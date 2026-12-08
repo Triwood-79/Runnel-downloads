@@ -1,0 +1,27 @@
+name: 报告问题
+description: 用可公开的复现步骤告诉我们哪里没跑通
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: 请使用合成材料，提交前确认截图和日志没有用户名、文件路径、账户信息或真实聊天内容。
+  - type: input
+    id: versions
+    attributes:
+      label: Runnel 版本和 Windows 版本
+      placeholder: Runnel 0.1.1，Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 如何复现
+      description: 从哪里点起，选择了哪些类型的素材，接收端是哪个软件？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期发生什么，实际发生了什么？
+    validations:
+      required: true
