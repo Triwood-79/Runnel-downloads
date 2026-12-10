@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>M0 focus probe</title>
+<style>body{font:17px system-ui;max-width:600px;margin:32px auto;background:#f8fafc;color:#142139}button{padding:12px 20px;font:inherit}pre{white-space:pre-wrap;background:white;padding:14px}</style>
+<h1>M0：提示窗是否抢焦点</h1>
+<p>点按钮后有 4 秒准备时间：切到一个空白 Word 文档，开始连续打字。提示窗会出现 1.5 秒。观察打字是否中断，重复 5 次。</p>
+<button id="run">4 秒后显示测试提示</button><pre id="result">尚未测试</pre>
+<script>document.querySelector('#run').onclick=async()=>{const b=document.querySelector('#run');b.disabled=true;document.querySelector('#result').textContent='请切到 Word 并开始打字……';try{const r=await window.__TAURI__.core.invoke('test_toast');document.querySelector('#result').textContent=JSON.stringify(r,null,2)}catch(e){document.querySelector('#result').textContent=String(e)}finally{b.disabled=false}};</script></html>

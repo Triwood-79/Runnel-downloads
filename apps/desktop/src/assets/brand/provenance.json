@@ -1,0 +1,16 @@
+{
+  "source": "User-supplied final centered Runnel icon, 2026-10-28",
+  "masters": {
+    "Runnel_Icon_Centered.svg": "26bfde03e0cd00f7a07a1f3e79d4d7b9589488abab5faa180e8bb6e426a91616",
+    "Runnel_Icon_Centered_512.png": "80e2cde27fabe666e55db78fe3c80cd5583adcbec8da7e63c93c8a37745f8c26",
+    "Runnel_Icon_Centered_1024.png": "6839267ff43c2cf6ee98ebf51480d44485bbf23f451b6031f0198b2d5e70d3de"
+  },
+  "primaryHex": "#345D4D",
+  "foregroundHex": "#FFFFFF",
+  "nativeVector": true,
+  "sameArtworkBothThemes": true,
+  "transformations": "None to supplied masters; downsample derived app icons only",
+  "supersedes": "Initial blue proposal and earlier bare green wave PNG",
+  "identifierPreserved": "com.placeholder.reservoir",
+  "executablePreserved": "reservoir-desktop.exe"
+}

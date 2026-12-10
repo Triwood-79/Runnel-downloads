@@ -1,0 +1,14 @@
+{
+  "name": "reservoir-workspace",
+  "private": true,
+  "version": "0.1.1",
+  "scripts": {
+    "tauri": "pnpm --filter reservoir-desktop tauri",
+    "dev": "pnpm --filter reservoir-desktop dev",
+    "build": "pnpm --filter reservoir-desktop build",
+    "check": "pnpm --filter reservoir-desktop check",
+    "licenses": "node scripts/check-frontend-licenses.cjs",
+    "notices": "node scripts/generate-notices.cjs"
+  },
+  "description": "Runnel — Local-first Context Capture & Handoff"
+}

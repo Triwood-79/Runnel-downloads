@@ -1,0 +1,24 @@
+const assert=require("node:assert/strict"),fs=require("node:fs"),vm=require("node:vm");
+const {chromium}=require("../apps/desktop/node_modules/playwright");
+(async()=>{
+ const browser=await chromium.launch({channel:"chrome",headless:true});const page=await browser.newPage();
+ await page.setContent('<base href="https://fixture.invalid/articles/"><p id="target">Fixture <a href="../source" onclick="alert(1)">link</a> <strong>note</strong><script>window.fixtureScriptWasRun=true</script></p>');
+ await page.evaluate(()=>{const range=document.createRange();range.selectNodeContents(document.getElementById("target"));getSelection().removeAllRanges();getSelection().addRange(range)});
+ const selected=await page.evaluate(()=>getSelection().toString());
+ let click,messageListener,installed,startup;const menus=[],calls=[],titles=[];
+ let reply={ok:true};
+ const chrome={contextMenus:{removeAll:async()=>{menus.length=0},create:m=>menus.push(m),onClicked:{addListener:f=>click=f}},runtime:{onInstalled:{addListener:f=>installed=f},onStartup:{addListener:f=>startup=f},onMessage:{addListener:f=>messageListener=f},sendNativeMessage:async(host,body)=>{calls.push({host,body});return reply}},action:{setBadgeText:async()=>{},setTitle:async item=>titles.push(item.title)},scripting:{executeScript:async args=>[{result:await page.evaluate(args.func)}]}};
+ const context=vm.createContext({chrome,URL,console});vm.runInContext(fs.readFileSync("extensions/browser/background.js","utf8"),context);
+ installed();await new Promise(r=>setTimeout(r,20));assert.equal(menus.length,2);assert(menus.every(m=>m.contexts[0]==="selection"));
+ const info={menuItemId:"annotate",selectionText:selected,pageUrl:"https://fixture.invalid/articles/entry",frameId:0,editable:false};
+ click(info,{id:7,title:"Synthetic browser fixture",url:info.pageUrl});
+ for(let i=0;i<50&&!calls.length;i++)await new Promise(r=>setTimeout(r,20));
+ assert.equal(calls.length,1);assert.equal(calls[0].host,"com.reservoir.capture");assert.equal(calls[0].body.action,"annotate");
+ assert(calls[0].body.html.includes('href="https://fixture.invalid/source"'));assert(!calls[0].body.html.includes("<script"));assert(!calls[0].body.html.includes("onclick"));
+ click({...info,editable:true},{id:7});await new Promise(r=>setTimeout(r,20));assert.equal(calls.length,1);
+ click({...info,pageUrl:"file:///C:/fixture"},{id:7,url:"file:///C:/fixture"});await new Promise(r=>setTimeout(r,20));assert.equal(calls.length,1);
+ const status=await new Promise(resolve=>{assert.equal(messageListener({action:"status"},{},resolve),true)});assert.equal(status.ok,true);
+ await browser.close();
+ const report={timestamp:new Date().toISOString(),passed:true,scope:"Extension worker with mocked Chrome API and real Chromium DOM extraction; not installed-extension acceptance",checks:["Two selection menu entries","Explicit click sends one local native message","HTML links resolve and scripts/handlers removed","Editable selection ignored","Unsupported page ignored","Popup status bridge"]};
+ fs.writeFileSync("docs/evidence/m2-browser-extension-contract.json",JSON.stringify(report,null,2)+"\n");console.log(JSON.stringify(report,null,2));
+})().catch(error=>{console.error(error);process.exitCode=1});

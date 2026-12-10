@@ -1,0 +1,1 @@
+chrome.runtime.sendMessage({action:"status"}).then(result=>{document.getElementById("status").textContent=result?.ok?(result.paused?"已连接 · 收集已暂停":"已连接到本机 Runnel"):result?.error||"本地连接未就绪";}).catch(()=>{document.getElementById("status").textContent="本地连接未就绪，请打开 Runnel。";});

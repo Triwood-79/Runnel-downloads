@@ -1,0 +1,93 @@
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),{spawn}=require("node:child_process");
+const {chromium}=require("../apps/desktop/node_modules/playwright");
+const report={timestamp:new Date().toISOString(),machine:process.env.COMPUTERNAME,scope:"Synthetic native WebView review only; no OS selection/clipboard/screenshot or installed browser-extension acceptance",checks:[],selectionObserver:process.env.RESERVOIR_TEST_NO_SELECTION==="1"?"Disabled in dedicated fixture launcher; OS focus/selection acceptance excluded":"Normal launcher; OS focus/selection acceptance not established by this suite"};
+async function native(message){
+ const child=spawn(path.resolve("target/debug/reservoir-desktop.exe"),["--native-host"],{windowsHide:true,stdio:["pipe","pipe","pipe"]});
+ const data=Buffer.from(JSON.stringify(message));const header=Buffer.alloc(4);header.writeUInt32LE(data.length);child.stdin.end(Buffer.concat([header,data]));
+ return await new Promise((resolve,reject)=>{let out=Buffer.alloc(0);let done=false;const timer=setTimeout(()=>{child.kill();reject(Error("Native host timeout"))},7000);
+ child.stdout.on("data",b=>{out=Buffer.concat([out,b]);if(!done&&out.length>=4&&out.length>=4+out.readUInt32LE()){done=true;clearTimeout(timer);resolve(JSON.parse(out.subarray(4,4+out.readUInt32LE()).toString()))}});
+ child.on("error",reject);child.on("exit",()=>{if(!done){clearTimeout(timer);reject(Error("Native host returned no frame"))}});
+ });
+}
+(async()=>{
+ let browser,main,review,isolated=false;
+ const check=(name)=>report.checks.push({name,passed:true});
+ const eventually=async(fn,value)=>{let last;for(let i=0;i<100;i++){last=await fn();if(last===value)return;await new Promise(r=>setTimeout(r,20));}assert.equal(last,value);};
+ try{
+ browser=await chromium.connectOverCDP("http://127.0.0.1:9231");
+ const pages=browser.contexts().flatMap(c=>c.pages());main=pages.find(p=>["http://127.0.0.1:4173/","http://tauri.localhost/"].includes(p.url()));review=pages.find(p=>p.url().includes("window=review"));
+ assert(main&&review,"Native main and review WebViews exist");
+ const invoke=(p,command,args={})=>p.evaluate(({command,args})=>window.__TAURI_INTERNALS__.invoke(command,args),{command,args});
+ const snapshot=()=>invoke(main,"get_snapshot");
+ const set=async patch=>{const s=await snapshot();return invoke(main,"set_preferences",{settings:{...s.settings,...patch}})};
+ const count=async()=> (await snapshot()).inbox;
+ const visibility=label=>invoke(main,"plugin:window|is_visible",{label});
+ const baseline=await count();const root=(await snapshot()).dataDir.replace("\\\\?\\", "");
+ assert(path.resolve(root).toLowerCase().startsWith(path.resolve("artifacts/m2-review-data").toLowerCase()),"isolated fixture data only");
+ isolated=true;
+ await set({language:"zh-CN",paused:false,selectionToolbar:false,dimBackground:true});
+ const assets=()=>fs.readdirSync(path.join(root,"assets")).length;
+ const beforeAssets=assets();
+ await invoke(main,"stage_review_fixture",{kind:"text"});
+ let draft=await invoke(main,"get_review");const cancelledId=draft.id;
+ await review.getByRole("button",{name:"收集",exact:true}).waitFor();
+ assert.equal(await count(),baseline);assert.equal(assets(),beforeAssets);check("Choice toolbar creates no item or asset");
+ await review.getByRole("button",{name:"收集",exact:true}).click();
+ await review.getByRole("button",{name:"确认收集",exact:true}).waitFor();
+ assert.equal(await count(),baseline);assert.equal(assets(),beforeAssets);check("Selecting Collect still does not save");
+ await review.getByRole("button",{name:"取消收集",exact:true}).click();
+ assert.equal(await invoke(main,"get_review"),null);
+ assert.equal(await count(),baseline);assert.equal(assets(),beforeAssets);check("Cancel discards only in-memory draft");
+ await invoke(main,"stage_review_fixture",{kind:"text"});
+ draft=await invoke(main,"get_review");
+ await review.getByRole("button",{name:"收集并备注",exact:true}).click();
+ await review.getByRole("textbox",{name:"你的想法或备注"}).fill("Synthetic review note — 原文与备注分开");
+ await eventually(()=>visibility("shade"),true);assert.equal(await count(),baseline);check("Note opens shade without saving");
+ await review.getByRole("textbox",{name:"你的想法或备注"}).press("Escape");
+ await review.getByRole("button",{name:"收集并备注",exact:true}).waitFor();
+ await eventually(()=>visibility("shade"),false);
+ await review.getByRole("button",{name:"收集并备注",exact:true}).click();
+ assert.equal(await review.getByRole("textbox",{name:"你的想法或备注"}).inputValue(),"Synthetic review note — 原文与备注分开");check("Esc returns to choices, clears shade and retains note");
+ await set({paused:true});
+ await review.getByRole("button",{name:"确认收集",exact:true}).click();
+ await review.getByRole("alert").waitFor();
+ assert.equal(await count(),baseline);assert((await invoke(main,"get_review")).id===draft.id);check("Failed confirmation retains draft and creates no item");
+ await set({paused:false});
+ await review.getByRole("button",{name:"确认收集",exact:true}).click();
+ await eventually(count,baseline+1);await eventually(()=>visibility("shade"),false);await eventually(()=>visibility("review"),false);
+ const item=(await snapshot()).items[0];
+ assert.equal(item.note,"Synthetic review note — 原文与备注分开");
+ assert(item.contentText.startsWith("Reservoir synthetic selection"));
+ check("Explicit green check saves original and note separately and removes shade");
+ await assert.rejects(()=>invoke(main,"confirm_review",{id:draft.id,note:"duplicate"}));
+ await invoke(main,"cancel_review",{id:cancelledId});
+ await eventually(count,baseline+1);check("Duplicate confirmation rejected; expired cancellation is safe");
+ await set({dimBackground:false});
+ await invoke(main,"stage_review_fixture",{kind:"image"});
+ draft=await invoke(main,"get_review");
+ assert(draft.image?.startsWith("data:image/png;base64,"));
+ const pixels=await review.evaluate(async image=>{const img=new Image;img.src=image;await img.decode();const c=document.createElement("canvas");c.width=2;c.height=2;const ctx=c.getContext("2d");ctx.drawImage(img,0,0);return [...ctx.getImageData(0,0,2,2).data]},draft.image);
+ assert.deepEqual(pixels,[255,0,0,255,0,255,0,255,0,0,255,255,255,255,255,255]);check("Pending image preview preserves synthetic 2×2 pixels");
+ await review.getByRole("button",{name:"收集并备注",exact:true}).click();
+ await eventually(()=>visibility("shade"),false);check("Dim-background preference is respected");
+ await review.getByRole("textbox",{name:"你的想法或备注"}).fill("Synthetic image note");
+ await review.getByRole("textbox",{name:"你的想法或备注"}).press("Enter");
+ await eventually(count,baseline+2);
+ const image=(await snapshot()).items.find(i=>i.id!==item.id&&i.kind==="image");assert(image&&fs.existsSync(path.join(root,image.imagePath)));check("Enter in note confirms synthetic image and writes its asset");
+ const status=await native({v:1,action:"status"});assert.equal(status.ok,true);assert.equal(status.paused,false);check("Real native host framing reaches per-user named-pipe desktop bridge");
+ const invalid=await native({v:2,action:"status"});assert.equal(invalid.ok,false);check("Bridge rejects unsupported protocol version");
+ const settings=(await snapshot()).settings;assert.equal(settings.hotkeys.screenshot,"Ctrl+~");assert.equal(settings.hotkeys.selected,"Alt+Shift+A");assert.equal(settings.hotkeys.annotated,"");
+ const conflicts=(await snapshot()).hotkeyConflicts;
+ assert(!conflicts.includes(settings.hotkeys.selected),"Default text shortcut must be available for this test");
+ assert(conflicts.every(key=>Object.values(settings.hotkeys).includes(key)));
+ report.registrationConflicts=conflicts;
+ check("Default text shortcut registered; screenshot binding retained and environment conflicts surfaced");
+ report.passed=true;
+ }catch(error){report.passed=false;report.error=String(error);throw error}
+ finally{
+  if(main&&isolated)try{const s=await main.evaluate(()=>window.__TAURI_INTERNALS__.invoke("get_snapshot"));const draft=await main.evaluate(()=>window.__TAURI_INTERNALS__.invoke("get_review"));if(draft)await main.evaluate(id=>window.__TAURI_INTERNALS__.invoke("cancel_review",{id}),draft.id);await main.evaluate(settings=>window.__TAURI_INTERNALS__.invoke("set_preferences",{settings}),{...s.settings,paused:true,selectionToolbar:false});}catch{}
+  fs.writeFileSync(process.env.RESERVOIR_REVIEW_REPORT || `docs/evidence/m2-review-native-${process.env.COMPUTERNAME || "unknown"}.json`,JSON.stringify(report,null,2)+"\n");
+  if(browser)await browser.close();
+  console.log(JSON.stringify(report,null,2));
+ }
+})().catch(()=>process.exitCode=1);

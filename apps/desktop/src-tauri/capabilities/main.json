@@ -1,0 +1,16 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main-window",
+  "description": "Local main-window event access only.",
+  "windows": [
+    "main",
+    "toast",
+    "quicknote",
+    "review",
+    "shade",
+    "screenshot"
+  ],
+  "permissions": [
+    "core:default"
+  ]
+}

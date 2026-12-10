@@ -1,0 +1,6 @@
+{
+  "source": "https://github.com/tauri-apps/binary-releases/releases/download/nsis-3.11/nsis-3.11.zip",
+  "copyingSha256": "e7dd514003ab96cb3ddccbc028fe5c795fccf57dc41f21cfb9d4dd16ead23bf5",
+  "selectedCompression": "zlib",
+  "reason": "LZMA module CPL1 is not selected;installer stub and selected compression use zlib terms."
+}

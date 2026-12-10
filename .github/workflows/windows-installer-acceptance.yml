@@ -1,0 +1,134 @@
+name: Windows installer acceptance
+
+on:
+  workflow_dispatch:
+    inputs:
+      candidate_tag:
+        description: Release containing the candidate installer and SHA256SUMS.txt
+        required: true
+        type: string
+      previous_tag:
+        description: Optional release for an upgrade-preservation test
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: windows-2025
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUNNEL_CANDIDATE_TAG: ${{ inputs.candidate_tag }}
+      RUNNEL_PREVIOUS_TAG: ${{ inputs.previous_tag }}
+    steps:
+      - name: Verify clean install, upgrade and uninstall
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $work = Join-Path $env:RUNNER_TEMP 'runnel-acceptance'
+          $install = Join-Path $work 'installed'
+          $exe = Join-Path $install 'reservoir-desktop.exe'
+          $uninstaller = Join-Path $install 'uninstall.exe'
+          $data = Join-Path ([Environment]::GetFolderPath('ApplicationData')) 'com.placeholder.reservoir'
+          $db = Join-Path $data 'reservoir.db'
+          $record = Join-Path $data 'acceptance-marker.txt'
+          $registry = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\Reservoir'
+          if ((Test-Path $data) -or (Test-Path $registry) -or (Test-Path $work)) {
+              throw 'Use a fresh runner profile for installer acceptance'
+          }
+          New-Item -ItemType Directory -Path $work | Out-Null
+
+          function Get-Installer($tag) {
+              $folder = Join-Path $work $tag
+              New-Item -ItemType Directory -Path $folder | Out-Null
+              gh release download $tag -R $env:GITHUB_REPOSITORY --pattern '*.exe' --pattern 'SHA256SUMS.txt' --dir $folder
+              if ($LASTEXITCODE) { throw "Could not download $tag" }
+              $files = @(Get-ChildItem -LiteralPath $folder -File -Filter '*.exe')
+              if ($files.Count -ne 1) { throw 'Expected exactly one installer' }
+              $checksum = (Get-Content -LiteralPath (Join-Path $folder 'SHA256SUMS.txt') -Raw).Trim() -split '\s+', 2
+              $hash = (Get-FileHash -LiteralPath $files[0].FullName).Hash
+              if ($checksum.Count -ne 2 -or $hash -ne $checksum[0] -or $files[0].Name -cne $checksum[1]) {
+                  throw "Invalid installer checksum for $tag"
+              }
+              Write-Host "$tag SHA256 $hash"
+              $files[0].FullName
+          }
+
+          function Invoke-App($file, $arguments, $waitSeconds = 90, $stdout = '') {
+              $options = @{
+                  FilePath = $file
+                  ArgumentList = $arguments
+                  PassThru = $true
+                  WindowStyle = 'Hidden'
+              }
+              if ($stdout) {
+                  $options.RedirectStandardOutput = $stdout
+                  $options.RedirectStandardError = "$stdout.stderr"
+              }
+              $process = Start-Process @options
+              if (!$process.WaitForExit($waitSeconds * 1000)) {
+                  Stop-Process -Id $process.Id -ErrorAction SilentlyContinue
+                  throw "Timed out running $([IO.Path]::GetFileName($file))"
+              }
+              if ($process.ExitCode -ne 0) { throw "Exit code $($process.ExitCode) from $([IO.Path]::GetFileName($file))" }
+          }
+
+          function Assert-Installed($version) {
+              if (!(Test-Path $uninstaller) -or !(Test-Path $exe)) { throw 'Installer did not write both binaries' }
+              if ((Get-ItemProperty -LiteralPath $registry).DisplayVersion -ne $version) {
+                  throw "Installed version does not match $version"
+              }
+          }
+
+          function Assert-Starts {
+              $stdout = Join-Path $work 'startup.json'
+              Invoke-App $exe '--smoke' 30 $stdout
+              $answer = Get-Content -LiteralPath $stdout -Raw
+              if (!$answer -or !($answer | ConvertFrom-Json).initialized -or !(Test-Path $db)) {
+                  throw "Startup probe did not report success (stdout present: $([bool]$answer), database present: $(Test-Path $db))"
+              }
+          }
+
+          if ($env:RUNNEL_CANDIDATE_TAG -notmatch '^v(\d+\.\d+\.\d+)-[A-Za-z0-9.-]+$') {
+              throw 'The candidate tag must identify a versioned prerelease'
+          }
+          $version = $Matches[1]
+          $candidate = Get-Installer $env:RUNNEL_CANDIDATE_TAG
+
+          Invoke-App $candidate "/S /D=$install"
+          Assert-Installed $version
+          1..8 | ForEach-Object { Assert-Starts }
+          Write-Host 'PASS clean installation and eight starts of the candidate'
+          Set-Content -LiteralPath $record -Value 'Runnel synthetic uninstall fixture' -NoNewline
+          Invoke-App $uninstaller '/S'
+          $isUninstalled = { !(Test-Path $exe) -and !(Test-Path $uninstaller) -and !(Test-Path $registry) }
+          for ($attempt = 0; $attempt -lt 50 -and !(& $isUninstalled); $attempt++) {
+              Start-Sleep -Milliseconds 200
+          }
+          if (!(& $isUninstalled) -or !(Test-Path $db) -or !(Test-Path $record)) {
+              throw 'Uninstall did not remove the app and preserve its data'
+          }
+          Write-Host 'PASS uninstall preserves data by default'
+
+          if (!$env:RUNNEL_PREVIOUS_TAG) { return }
+          if ($env:RUNNEL_PREVIOUS_TAG -notmatch '^v(\d+\.\d+\.\d+)(?:-[A-Za-z0-9.-]+)?$') {
+              throw 'The previous tag must identify a versioned release'
+          }
+          $previousVersion = $Matches[1]
+          $legacy = Get-Installer $env:RUNNEL_PREVIOUS_TAG
+          Move-Item -LiteralPath $data -Destination (Join-Path $work 'candidate-profile')
+          Invoke-App $legacy "/S /D=$install"
+          Assert-Installed $previousVersion
+          Assert-Starts
+          Set-Content -LiteralPath $record -Value 'Runnel synthetic upgrade fixture' -NoNewline
+          $databaseBefore = (Get-FileHash -LiteralPath $db).Hash
+          Invoke-App $candidate "/S /D=$install"
+          Assert-Installed $version
+          if (!(Test-Path $record) -or (Get-FileHash -LiteralPath $db).Hash -ne $databaseBefore) {
+              throw 'Upgrade changed or removed the app data'
+          }
+          Assert-Starts
+          Write-Host 'PASS previous-version upgrade preserves data and the candidate starts'

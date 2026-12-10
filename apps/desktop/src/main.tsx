@@ -1,0 +1,16 @@
+import React from "react";
+import { createRoot } from "react-dom/client";
+import "./i18n";
+import "./style.css";
+import Main from "./windows/main";
+import QuickNote from "./windows/quicknote";
+import Toast from "./windows/toast";
+import Review from "./windows/review";
+import Shade from "./windows/shade";
+import Screenshot from "./windows/screenshot";
+const kind=new URLSearchParams(location.search).get("window");
+const App=kind==="screenshot"?Screenshot:kind==="toast"?Toast:kind==="quicknote"?QuickNote:kind==="review"?Review:kind==="shade"?Shade:Main;
+if(kind==="screenshot")document.documentElement.classList.add("screenshot-document");
+if(kind==="toast")document.documentElement.classList.add("toast-document");
+if(kind==="shade")document.documentElement.classList.add("shade-document");
+createRoot(document.getElementById("root")!).render(<React.StrictMode><App /></React.StrictMode>);

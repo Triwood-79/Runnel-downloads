@@ -1,0 +1,38 @@
+[package]
+name = "reservoir-desktop"
+description = "Runnel — Local-first Context Capture & Handoff"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+build = "build.rs"
+[lib]
+name = "reservoir_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+[dependencies]
+reservoir-core = { version = "0.1.1", path = "../../../crates/core" }
+tauri = { version = "=2.12.3", features = ["tray-icon"] }
+tauri-plugin-single-instance = "2"
+tauri-plugin-autostart = "2"
+serde.workspace = true
+serde_json.workspace = true
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt"] }
+tracing-appender = "0.2"
+sys-locale = "0.3"
+image = { version = "0.25", default-features = false, features = ["png", "bmp"] }
+chrono = "0.4"
+tauri-plugin-dialog = "2"
+trash = "5"
+base64 = "0.22"
+xcap = { version = "=0.9.8", default-features = false }
+windows-core = "=0.62.2"
+windows = {version = "0.62.2", features = ["Win32_System_Com", "Win32_UI_Accessibility", "Win32_UI_Shell", "Win32_System_Diagnostics_ToolHelp"] }
+[features]
+default = ["custom-protocol"]
+result-return = ["reservoir-core/result-return"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[dev-dependencies]
+tempfile = "3"

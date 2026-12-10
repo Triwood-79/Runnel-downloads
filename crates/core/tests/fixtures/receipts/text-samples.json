@@ -1,0 +1,38 @@
+[
+  {
+    "name": "ChatGPT-synthetic-1",
+    "text": "Here is the result.\n```context-receipt\nbatch: B-20261020-99\nI01: done | Comparison completed\n```\nLet me know."
+  },
+  {
+    "name": "ChatGPT-synthetic-2",
+    "text": "```yaml\nbatch: B-20261020-99\n- **I01**： DONE ｜ 已完成比较\n```"
+  },
+  {
+    "name": "ChatGPT-synthetic-3",
+    "text": "**batch:** B-20261020-99\n* **I01**: done | See `D:/My Notes/result.md`"
+  },
+  {
+    "name": "Claude-synthetic-1",
+    "text": "Here is the result.\n```context-receipt\nbatch: B-20261020-99\nI01: done | Comparison completed\n```\nLet me know."
+  },
+  {
+    "name": "Claude-synthetic-2",
+    "text": "```yaml\nbatch: B-20261020-99\n- **I01**： DONE ｜ 已完成比较\n```"
+  },
+  {
+    "name": "Claude-synthetic-3",
+    "text": "**batch:** B-20261020-99\n* **I01**: done | See `D:/My Notes/result.md`"
+  },
+  {
+    "name": "Gemini-synthetic-1",
+    "text": "Here is the result.\n```context-receipt\nbatch: B-20261020-99\nI01: done | Comparison completed\n```\nLet me know."
+  },
+  {
+    "name": "Gemini-synthetic-2",
+    "text": "```yaml\nbatch: B-20261020-99\n- **I01**： DONE ｜ 已完成比较\n```"
+  },
+  {
+    "name": "Gemini-synthetic-3",
+    "text": "**batch:** B-20261020-99\n* **I01**: done | See `D:/My Notes/result.md`"
+  }
+]

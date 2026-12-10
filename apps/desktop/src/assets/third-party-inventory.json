@@ -1,0 +1,4665 @@
+{
+  "target": "x86_64-pc-windows-msvc",
+  "packages": [
+    {
+      "name": "@babel/runtime",
+      "version": "7.29.10",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "8f08c824b2bb54eda2b6ee6053d2eeed46877b3b7b2ef3f60fc2b9fa580f54b2"
+        }
+      ]
+    },
+    {
+      "name": "@mixmark-io/domino",
+      "version": "2.2.0",
+      "license": "BSD-2-Clause",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "017ae1c720ce2ed92c88ecc934614210e39c298dc692becc3938f87f2ac85f67"
+        }
+      ]
+    },
+    {
+      "name": "@tauri-apps/api",
+      "version": "2.12.3",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE-APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        },
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "7c667b0cf9860e6a1e3f221a84c0162f35268665acf88dce521ed665ed1e7b93"
+        }
+      ]
+    },
+    {
+      "name": "@types/react",
+      "version": "19.3.0",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "csstype",
+      "version": "3.2.3",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "6a972b33787e14304b4cfca68387f8644d11788a5d551731196b8e64dd9f0431"
+        }
+      ]
+    },
+    {
+      "name": "html-parse-stringify",
+      "version": "3.1.0",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "4cfbc1e02d75be5e83a093e4f3f98356ffabf7065a6a3a23f216c49920cb2379"
+        }
+      ]
+    },
+    {
+      "name": "i18next",
+      "version": "25.10.10",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "a060712553bb8b786ec373e2da39748c3e8e0747e0accbb3e4e02cabd8536716"
+        }
+      ]
+    },
+    {
+      "name": "marked",
+      "version": "18.1.1",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "dd923de9769808b2820f68a2ea9d90b62d9348709e13ee95c234e4acc6d3ee09"
+        }
+      ]
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.0",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cf9b17822d1fcd4ff32ccbe14183386fb3adf6f2ff92dc184130823f7fc28173"
+        }
+      ]
+    },
+    {
+      "name": "react-i18next",
+      "version": "16.6.6",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "a7748879aa4d35021cad9a22215ff34122131f77936396d07682b7fab0863ab6"
+        }
+      ]
+    },
+    {
+      "name": "react",
+      "version": "19.3.0",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cf9b17822d1fcd4ff32ccbe14183386fb3adf6f2ff92dc184130823f7fc28173"
+        }
+      ]
+    },
+    {
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cf9b17822d1fcd4ff32ccbe14183386fb3adf6f2ff92dc184130823f7fc28173"
+        }
+      ]
+    },
+    {
+      "name": "turndown-plugin-gfm",
+      "version": "1.0.2",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0f3c6ce0dc7f4030e043f449e4a95bb1a173edc91177f4a22073dacb8ff64249"
+        }
+      ]
+    },
+    {
+      "name": "turndown",
+      "version": "7.2.4",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "0f3c6ce0dc7f4030e043f449e4a95bb1a173edc91177f4a22073dacb8ff64249"
+        }
+      ]
+    },
+    {
+      "name": "typescript",
+      "version": "5.9.2",
+      "license": "Apache-2.0",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE.txt",
+          "sha256": "17fff8940e00c256329084b60e964c1986a32a453f82cf16f9e0e38491d7eae6"
+        }
+      ]
+    },
+    {
+      "name": "use-sync-external-store",
+      "version": "1.7.0",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cf9b17822d1fcd4ff32ccbe14183386fb3adf6f2ff92dc184130823f7fc28173"
+        }
+      ]
+    },
+    {
+      "name": "void-elements",
+      "version": "3.1.0",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "bc3fa41de8a1be82b8f8f98d59e7025b2b53030daf1899dfd4d2b8a7d4c89e63"
+        }
+      ]
+    },
+    {
+      "name": "zustand",
+      "version": "5.0.15",
+      "license": "MIT",
+      "kind": "frontend-runtime",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "384a8fa756d4ca7e5df8639719e5ee7e279b2b27d2ccecbbe4222733050d4423"
+        }
+      ]
+    },
+    {
+      "name": "NSIS",
+      "version": "3.11",
+      "license": "Zlib",
+      "kind": "installer-stub",
+      "files": [
+        {
+          "name": "NSIS-3.11-STUB-ZLIB.txt",
+          "sha256": "1888fd6346a0886738aa062c4ebed05f697009632cd6f5d5f5ae533bdf6edc2d"
+        }
+      ]
+    },
+    {
+      "name": "tauri-nsis-template",
+      "version": "2.12.2",
+      "license": "MIT",
+      "kind": "installer-template",
+      "files": [
+        {
+          "name": "TAURI-NSIS-TEMPLATE-MIT.txt (source: tauri-apps/tauri, tauri-cli-v2.12.2)",
+          "sha256": "9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d"
+        }
+      ]
+    },
+    {
+      "name": "adler2",
+      "version": "2.0.1",
+      "license": "0BSD OR MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-0BSD",
+          "sha256": "a21c914647d33e48cb4d213dfb0749dbb45491514da9d3a8ffc4763cf456217d"
+        },
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "1bc86297d03201537284dc3f7bc105c8ab7b053b3372d96ab935bc54acc7a430"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "aho-corasick",
+      "version": "1.1.5",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "alloc-no-stdlib",
+      "version": "3.0.0",
+      "license": "BSD-3-Clause",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "6c91ec82929f91ffa341a9928e5c98b44767c6a1bb8d7789edad88d3fa5681af"
+        }
+      ]
+    },
+    {
+      "name": "alloc-stdlib",
+      "version": "0.3.0",
+      "license": "BSD-3-Clause",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "licenses/third-party/alloc-stdlib-0.3.0-LICENSE.txt (source: https://github.com/dropbox/rust-alloc-no-stdlib/blob/0a81fd6928ea3b33c8cd484aa4575d50ffb98012/LICENSE)",
+          "sha256": "6c91ec82929f91ffa341a9928e5c98b44767c6a1bb8d7789edad88d3fa5681af"
+        }
+      ]
+    },
+    {
+      "name": "anyhow",
+      "version": "1.0.104",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "auto-launch",
+      "version": "0.6.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "fbda89b82ff219cd5e9ce91f0f4d5da6adddc4d66f445138851fba74b9e92571"
+        }
+      ]
+    },
+    {
+      "name": "autocfg",
+      "version": "1.5.1",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "99afaa30c17801207692138b8a7d9f7522b52711dabb4cde25855dadc950e4c8"
+        }
+      ]
+    },
+    {
+      "name": "base64",
+      "version": "0.22.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "6a8da4c78c729176907b068222cc6e8e612b09c7345628c98cbceb22c0f06979"
+        }
+      ]
+    },
+    {
+      "name": "base64",
+      "version": "0.23.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "2ff8d973431258f88429889a3a2358d66b167bd3e64764ec88f531293518dda5"
+        }
+      ]
+    },
+    {
+      "name": "bit-set",
+      "version": "0.8.0",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "7e1b38c60796dd9949d6f26bd124e353a4a709b70e90810e2608f30195454da0"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4c4e6eed8b86b56fa8f22056ff64bbaae60df3fd0a0101a289729b4477bae1d4"
+        }
+      ]
+    },
+    {
+      "name": "bit-vec",
+      "version": "0.8.0",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "7e1b38c60796dd9949d6f26bd124e353a4a709b70e90810e2608f30195454da0"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4c4e6eed8b86b56fa8f22056ff64bbaae60df3fd0a0101a289729b4477bae1d4"
+        }
+      ]
+    },
+    {
+      "name": "bitflags",
+      "version": "1.3.2",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "14435fbcd271e2783f721b57b7bf4f6502c1379249a4300e0e5bb774686c2d90"
+        }
+      ]
+    },
+    {
+      "name": "bitflags",
+      "version": "2.13.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "14435fbcd271e2783f721b57b7bf4f6502c1379249a4300e0e5bb774686c2d90"
+        }
+      ]
+    },
+    {
+      "name": "block-buffer",
+      "version": "0.10.4",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "e8541ea93f027a6c2cf077362f74492bdf0bb8354f63029962d84f1c130937a4"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "5ff5253f2cb9347c4b3b1c8ecc5057c4b534ae21fab479f8ac77409bb6d6efa4"
+        }
+      ]
+    },
+    {
+      "name": "brotli-decompressor",
+      "version": "6.0.1",
+      "license": "BSD-3-Clause/MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "6c91ec82929f91ffa341a9928e5c98b44767c6a1bb8d7789edad88d3fa5681af"
+        }
+      ]
+    },
+    {
+      "name": "brotli",
+      "version": "9.0.0",
+      "license": "BSD-3-Clause AND MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.BSD-3-Clause",
+          "sha256": "6c91ec82929f91ffa341a9928e5c98b44767c6a1bb8d7789edad88d3fa5681af"
+        },
+        {
+          "name": "LICENSE.MIT",
+          "sha256": "2a57418d6b10947fe0dfbec3a600269e2745136c125cbf15b256e5ae18af23cb"
+        }
+      ]
+    },
+    {
+      "name": "bs58",
+      "version": "0.5.1",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "67047503c71f90918a89209a99aaacd9db2d28a6ab6bc6568b8506bcbab5d9d8"
+        }
+      ]
+    },
+    {
+      "name": "bytemuck_derive",
+      "version": "1.12.1",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "0e3cbff251c122b9dc79d8193e04f631640c3dbaa90faaae9a439ebf8cda96cb"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "dfbd1c2a36dcf9af64e31f070485c57a51961a2767ed0a48541ec065a9c3a5f1"
+        },
+        {
+          "name": "LICENSE-ZLIB",
+          "sha256": "943f36fd309fb5ea67a82f577433f4ed3bc877e5b00f9b874e2f8b7f72bf0bdc"
+        }
+      ]
+    },
+    {
+      "name": "bytemuck",
+      "version": "1.25.2",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "0e3cbff251c122b9dc79d8193e04f631640c3dbaa90faaae9a439ebf8cda96cb"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "dfbd1c2a36dcf9af64e31f070485c57a51961a2767ed0a48541ec065a9c3a5f1"
+        },
+        {
+          "name": "LICENSE-ZLIB",
+          "sha256": "943f36fd309fb5ea67a82f577433f4ed3bc877e5b00f9b874e2f8b7f72bf0bdc"
+        }
+      ]
+    },
+    {
+      "name": "byteorder-lite",
+      "version": "0.1.0",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "byteorder",
+      "version": "1.5.0",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "bytes",
+      "version": "1.12.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "51f778ffff2c0705f0392f4202c932c7c93124850ced31abb7eef1e937da42c4"
+        }
+      ]
+    },
+    {
+      "name": "camino",
+      "version": "1.2.6",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "cargo_metadata",
+      "version": "0.19.2",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "cargo_toml",
+      "version": "1.0.1",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "fa4363848a0f6846633204f15e6570ad77dd22202129567d4db120d53d681417"
+        }
+      ]
+    },
+    {
+      "name": "cargo-platform",
+      "version": "0.1.9",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "1bc86297d03201537284dc3f7bc105c8ab7b053b3372d96ab935bc54acc7a430"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "cc",
+      "version": "1.8.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "84e1bbfebd74e4196cfa0ea5cf58e677aa24b47c6661adbb19fb07920d089d1d"
+        }
+      ]
+    },
+    {
+      "name": "cfb",
+      "version": "0.14.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "3ce3e2561c6a4cd41b435e1358d71aab5dbfe6b91a7e9b8b57df9a605c0ab87a"
+        }
+      ]
+    },
+    {
+      "name": "cfg-if",
+      "version": "1.0.5",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "84e1bbfebd74e4196cfa0ea5cf58e677aa24b47c6661adbb19fb07920d089d1d"
+        }
+      ]
+    },
+    {
+      "name": "chrono",
+      "version": "0.4.45",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.txt",
+          "sha256": "ce4a94c006fa5d157d196768fdba0b21d26f58e5599e8fccfa9ea374433e4ece"
+        }
+      ]
+    },
+    {
+      "name": "cookie",
+      "version": "0.18.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "c859d211879e327ddaf0d0956e4e4e09b0c18bdbd895b033d5be627f0af3b64f"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "47c8d25246e6cb7b53b7992247a5f3bd181ef782526b19e220ad7e7e05797ae0"
+        }
+      ]
+    },
+    {
+      "name": "cpufeatures",
+      "version": "0.2.17",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "e8541ea93f027a6c2cf077362f74492bdf0bb8354f63029962d84f1c130937a4"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "6334e52844d698f528b923f406aeb5bc3a2c6da77916c3b79f1662622fcde897"
+        }
+      ]
+    },
+    {
+      "name": "crc32fast",
+      "version": "1.5.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "9599127e421e16595d107a20935532cdb97ff570fbb0b06ed3aa67b04d0185a2"
+        }
+      ]
+    },
+    {
+      "name": "crossbeam-channel",
+      "version": "0.5.17",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "5a7d13c6710cdec29e74eb3172b80712049c34099ab7259661ada051fc90777b"
+        },
+        {
+          "name": "LICENSE-THIRD-PARTY",
+          "sha256": "d10fa7c720bcb4daad01d60873373dc82a099cb71dde5d143e8d7f6b99325e2e"
+        }
+      ]
+    },
+    {
+      "name": "crossbeam-utils",
+      "version": "0.8.23",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "5a7d13c6710cdec29e74eb3172b80712049c34099ab7259661ada051fc90777b"
+        }
+      ]
+    },
+    {
+      "name": "crypto-common",
+      "version": "0.1.7",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "e8541ea93f027a6c2cf077362f74492bdf0bb8354f63029962d84f1c130937a4"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "692b1604961dd580cfcde8cc33d2c587f5f6349b00c449662194fb1586e850c5"
+        }
+      ]
+    },
+    {
+      "name": "cssparser-macros",
+      "version": "0.7.1",
+      "license": "MPL-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30"
+        }
+      ]
+    },
+    {
+      "name": "cssparser",
+      "version": "0.37.0",
+      "license": "MPL-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30"
+        }
+      ]
+    },
+    {
+      "name": "ctor",
+      "version": "1.0.13",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "bccaa8b6c09f94e81f06696e179dbe058464bbdfbc823b6d49cada1d71e84ac3"
+        }
+      ]
+    },
+    {
+      "name": "darling_core",
+      "version": "0.24.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cc8f3c8ab396de7fa549e3907319281cf13d0a4a456a2b0695c5b61d877dba68"
+        }
+      ]
+    },
+    {
+      "name": "darling_macro",
+      "version": "0.24.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cc8f3c8ab396de7fa549e3907319281cf13d0a4a456a2b0695c5b61d877dba68"
+        }
+      ]
+    },
+    {
+      "name": "darling",
+      "version": "0.24.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cc8f3c8ab396de7fa549e3907319281cf13d0a4a456a2b0695c5b61d877dba68"
+        }
+      ]
+    },
+    {
+      "name": "defmt-macros",
+      "version": "1.1.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "7e1b38c60796dd9949d6f26bd124e353a4a709b70e90810e2608f30195454da0"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "2710a622a896bba67356913d4d0492cab5465f61b2ecce6d880aeb483834fb50"
+        }
+      ]
+    },
+    {
+      "name": "defmt-parser",
+      "version": "1.0.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "licenses/third-party/defmt-parser-1.0.0-LICENSE-MIT.txt (source: https://github.com/knurling-rs/defmt/blob/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/LICENSE-MIT)",
+          "sha256": "2710a622a896bba67356913d4d0492cab5465f61b2ecce6d880aeb483834fb50"
+        },
+        {
+          "name": "licenses/third-party/defmt-parser-1.0.0-LICENSE-APACHE.txt (source: https://github.com/knurling-rs/defmt/blob/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/LICENSE-APACHE)",
+          "sha256": "7e1b38c60796dd9949d6f26bd124e353a4a709b70e90810e2608f30195454da0"
+        }
+      ]
+    },
+    {
+      "name": "defmt",
+      "version": "1.1.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "7e1b38c60796dd9949d6f26bd124e353a4a709b70e90810e2608f30195454da0"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "2710a622a896bba67356913d4d0492cab5465f61b2ecce6d880aeb483834fb50"
+        }
+      ]
+    },
+    {
+      "name": "deranged",
+      "version": "0.5.9",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-Apache",
+          "sha256": "b4839ecf405b5fa4a20f234ae6b686ab7f245e7eec8eb634174b833ea86a4653"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "1b66e3be6894b377a3b48201fbe33aab04c6a214f09309100a532b70ed497687"
+        }
+      ]
+    },
+    {
+      "name": "derive_more-impl",
+      "version": "2.1.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "4a4d43f3f90d1d8b5f55a3598015779f5aa94baa203a0e5a7b7c853f7d2426ea"
+        }
+      ]
+    },
+    {
+      "name": "derive_more",
+      "version": "2.1.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "4a4d43f3f90d1d8b5f55a3598015779f5aa94baa203a0e5a7b7c853f7d2426ea"
+        }
+      ]
+    },
+    {
+      "name": "digest",
+      "version": "0.10.7",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "e8541ea93f027a6c2cf077362f74492bdf0bb8354f63029962d84f1c130937a4"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "9c5127ab88e8f55b26f7846eefbe1f582b9c2c596c65bfbb9a622b0c6f678d13"
+        }
+      ]
+    },
+    {
+      "name": "dirs-sys",
+      "version": "0.5.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "74f1c9127a52df2c3a97824a7e7ac7eace026839599009a64c0a24ad7cd460e3"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "f25a5b606859d4fa98c044a5a958de63a12f2f3718306df7f1a0d27fc49b7f7a"
+        }
+      ]
+    },
+    {
+      "name": "dirs",
+      "version": "7.0.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "74f1c9127a52df2c3a97824a7e7ac7eace026839599009a64c0a24ad7cd460e3"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "f25a5b606859d4fa98c044a5a958de63a12f2f3718306df7f1a0d27fc49b7f7a"
+        }
+      ]
+    },
+    {
+      "name": "displaydoc",
+      "version": "0.2.7",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "dom_query",
+      "version": "0.28.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "7554701d1e74fc434f68c522b1dd743c8c16d816a4b761b5213f367b898884c8"
+        }
+      ]
+    },
+    {
+      "name": "dpi",
+      "version": "0.1.2",
+      "license": "Apache-2.0 AND MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+        },
+        {
+          "name": "LICENSE-LIBM-MIT",
+          "sha256": "e07664cb9e31644242c7c178258826374a0533c384de181cb87d17179a2dc077"
+        }
+      ]
+    },
+    {
+      "name": "dtoa-short",
+      "version": "0.3.5",
+      "license": "MPL-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "4b89d4518bd135ab4ee154a7bce722246b57a98c3d7efc1a09409898160c2bd1"
+        }
+      ]
+    },
+    {
+      "name": "dtoa",
+      "version": "1.0.11",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "dunce",
+      "version": "1.0.5",
+      "license": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03"
+        }
+      ]
+    },
+    {
+      "name": "dyn-clone",
+      "version": "1.0.20",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "embed-resource",
+      "version": "3.0.12",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c4be15bd543af19231ce7866442f74e8e4f226f1f409f40829279ed8f4a1a27f"
+        }
+      ]
+    },
+    {
+      "name": "equivalent",
+      "version": "1.0.3",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4428cd87371acbd49f9f6380125492cd1e89df621d2fd7f55e30a0891f96a433"
+        }
+      ]
+    },
+    {
+      "name": "erased-serde",
+      "version": "0.4.10",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "fallible-iterator",
+      "version": "0.3.0",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "2ff0b8901359ce9bb419096f7761f0ac53b4c0f90755901161dc2cdddc8a7671"
+        }
+      ]
+    },
+    {
+      "name": "fallible-streaming-iterator",
+      "version": "0.1.9",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "dfc632cd74cca1e281fc4e94dfe1915c53de7e102fec71439ab36f1a975280ce"
+        }
+      ]
+    },
+    {
+      "name": "fastrand",
+      "version": "2.5.0",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "fdeflate",
+      "version": "0.3.7",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "77949ead506e84e3ff5c31f784bdc17b6c4095d4102edae05dc5557ef6c61c8c"
+        }
+      ]
+    },
+    {
+      "name": "find-msvc-tools",
+      "version": "0.1.14",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "84e1bbfebd74e4196cfa0ea5cf58e677aa24b47c6661adbb19fb07920d089d1d"
+        }
+      ]
+    },
+    {
+      "name": "flate2",
+      "version": "1.1.10",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "1b7402ea003f3186c7365a26343794193828b67f2650bdbb75d5a4f588e56c7d"
+        }
+      ]
+    },
+    {
+      "name": "fnv",
+      "version": "1.0.7",
+      "license": "Apache-2.0 / MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "c48b7333c00b9776f5571ecaaabf73b9a5343b049bdad89ed05894b45cdc7cc5"
+        }
+      ]
+    },
+    {
+      "name": "foldhash",
+      "version": "0.2.0",
+      "license": "Zlib",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744"
+        }
+      ]
+    },
+    {
+      "name": "form_urlencoded",
+      "version": "1.2.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "33ed9a8ecf556f161ec5d7e8761712f404d082bf9eeb8f6085d43517b5938be4"
+        }
+      ]
+    },
+    {
+      "name": "generic-array",
+      "version": "0.14.7",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c09aae9d3c77b531f56351a9947bc7446511d6b025b3255312d3e3442a9a7583"
+        }
+      ]
+    },
+    {
+      "name": "getrandom",
+      "version": "0.3.4",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "e7330bf53074b4a9c5896f4a03d782be7f163381e45923d5e2369fe194a19f99"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "73af2019a565c0e6d05ae4ad97bf9c1815f75b7d559ec2c3c5abebf60444b040"
+        }
+      ]
+    },
+    {
+      "name": "getrandom",
+      "version": "0.4.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "e7330bf53074b4a9c5896f4a03d782be7f163381e45923d5e2369fe194a19f99"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "94b1870d380ccf537d5bdfda2de882965c9afb814acc375cb1b47fc1a0014ee3"
+        }
+      ]
+    },
+    {
+      "name": "glob",
+      "version": "0.3.4",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "14435fbcd271e2783f721b57b7bf4f6502c1379249a4300e0e5bb774686c2d90"
+        }
+      ]
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.12.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "ae9791f02f2bbe0ce17b434753af97be6e5284b6f8e9f22db3c1f0f11b2e015a"
+        }
+      ]
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.16.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "ae9791f02f2bbe0ce17b434753af97be6e5284b6f8e9f22db3c1f0f11b2e015a"
+        }
+      ]
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.17.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "ae9791f02f2bbe0ce17b434753af97be6e5284b6f8e9f22db3c1f0f11b2e015a"
+        }
+      ]
+    },
+    {
+      "name": "hashlink",
+      "version": "0.11.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "7e1b38c60796dd9949d6f26bd124e353a4a709b70e90810e2608f30195454da0"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "e915669a595b11a200873df8286561881b0e04932f6412a585db6297ba0bc97c"
+        }
+      ]
+    },
+    {
+      "name": "heck",
+      "version": "0.5.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "033a9383ff21d1e4811d98dd2e0081b0ba0d9c9a31d6c7ba9e63e3488479bf29"
+        }
+      ]
+    },
+    {
+      "name": "hex",
+      "version": "0.4.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "9dde4a6ad496606322ae0b61b70dc7123fa231be543caa0896d567e34d20fbf8"
+        }
+      ]
+    },
+    {
+      "name": "html5ever",
+      "version": "0.39.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "35af0fd883383c93182e1905fcfab6ee99d70fdc34254ab8da24b9c8ac2e69f1"
+        }
+      ]
+    },
+    {
+      "name": "http",
+      "version": "1.5.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "881c9fe2d29b216aac4499364653fda35310c7212321b54dc4f8af51fa1d5d36"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "f47894ff9c86dc7e364e3c161a13b4b7414da6192b91d0eccf0161f944f753e5"
+        }
+      ]
+    },
+    {
+      "name": "ico",
+      "version": "0.5.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "95573f040b56af53b368e25454c8cd660dfa72ab6999327e6120095846650ebd"
+        }
+      ]
+    },
+    {
+      "name": "icu_collections",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "icu_locale_core",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "icu_normalizer_data",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "icu_normalizer",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "icu_properties_data",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "icu_properties",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "icu_provider",
+      "version": "2.3.1",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "ident_case",
+      "version": "1.0.1",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "1847e0e0698142ed4347c1441a9fa81c8fbddd44b1d8bbcd5e3647f991759d7f"
+        }
+      ]
+    },
+    {
+      "name": "idna_adapter",
+      "version": "1.2.2",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "0d8a0aecbcbaf0573dea8de966d252874fa4b99f3e1650976dc8a0a2fc062c71"
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7a8093fb4a93f23e2bc9081b53b6187ea14a1c9303e513184726d8cdcbfa418a"
+        }
+      ]
+    },
+    {
+      "name": "image",
+      "version": "0.25.10",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "77949ead506e84e3ff5c31f784bdc17b6c4095d4102edae05dc5557ef6c61c8c"
+        }
+      ]
+    },
+    {
+      "name": "indexmap",
+      "version": "1.9.3",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4f2ac128e429d9646bf481baaa120eb561234f980503d337c710c06d0af6bbf9"
+        }
+      ]
+    },
+    {
+      "name": "indexmap",
+      "version": "2.14.2",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4f2ac128e429d9646bf481baaa120eb561234f980503d337c710c06d0af6bbf9"
+        }
+      ]
+    },
+    {
+      "name": "infer",
+      "version": "0.22.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "7804ded9273b80f1e440aea015205b483552f7eaca89ac87f130c55045d284a7"
+        }
+      ]
+    },
+    {
+      "name": "itoa",
+      "version": "1.0.18",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "jiff-core",
+      "version": "0.1.1",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "jiff-tzdb-platform",
+      "version": "0.1.3",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "jiff-tzdb",
+      "version": "0.1.9",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "jiff",
+      "version": "0.2.38",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "json-patch",
+      "version": "4.2.0",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "19328c46c44f54ceb009d22439de53222d4b51071b1150a91ee64faac3b14741"
+        }
+      ]
+    },
+    {
+      "name": "jsonptr",
+      "version": "0.7.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "5f89ce4ac63b1c6047860d26210d61c5a7ace16ec3fe4a612c4c2c0c6635a96a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "055a1711063672c832485672bf05e5d58306a5761cc182a26fc9d10187882b6d"
+        }
+      ]
+    },
+    {
+      "name": "keyboard-types",
+      "version": "0.8.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "31dbbab009f1b2e59a1622d5955dfafc38ebe834000215b49d954c6f85fe927c"
+        }
+      ]
+    },
+    {
+      "name": "lazy_static",
+      "version": "1.5.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "libc",
+      "version": "0.2.190",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "c96302294382bf166f3963bdbce0760aa2b9f0abaa2a7bdb296de7a1c7b51867"
+        }
+      ]
+    },
+    {
+      "name": "libsqlite3-sys",
+      "version": "0.36.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "6061b8ea5b16d94a796c9837aadc73a8e72a11b3045c98d3a0712d2a0fef84ac"
+        }
+      ]
+    },
+    {
+      "name": "litemap",
+      "version": "0.8.3",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "lock_api",
+      "version": "0.4.14",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "8d1f81ea4e87111d557b185d58d996e7bcb974c19c364197fffd4e814fd9b6fa"
+        }
+      ]
+    },
+    {
+      "name": "log",
+      "version": "0.4.34",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "14435fbcd271e2783f721b57b7bf4f6502c1379249a4300e0e5bb774686c2d90"
+        }
+      ]
+    },
+    {
+      "name": "markup5ever",
+      "version": "0.39.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "35af0fd883383c93182e1905fcfab6ee99d70fdc34254ab8da24b9c8ac2e69f1"
+        }
+      ]
+    },
+    {
+      "name": "memchr",
+      "version": "2.8.3",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "mime",
+      "version": "0.3.17",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "a302dc760d97dc623f8549327a3db1793dd22efc5cce07ec583c278c50b4c3b7"
+        }
+      ]
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.8.9",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "7427abc630365f6335b3ced8b620b6c8a87b3793edea701d15cdde01ec7a6cde"
+        },
+        {
+          "name": "LICENSE-APACHE.md",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT.md",
+          "sha256": "ac9859ce4e9a80a4846ee0b453981427f4fc2ba9ac7d0e568de61ab80a53d86d"
+        },
+        {
+          "name": "LICENSE-ZLIB.md",
+          "sha256": "eac3911cc3d41ffb7de705edeec755d3f83189b61839389cc9079acb54d8c5af"
+        }
+      ]
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.9.1",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "7427abc630365f6335b3ced8b620b6c8a87b3793edea701d15cdde01ec7a6cde"
+        },
+        {
+          "name": "LICENSE-APACHE.md",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT.md",
+          "sha256": "ac9859ce4e9a80a4846ee0b453981427f4fc2ba9ac7d0e568de61ab80a53d86d"
+        },
+        {
+          "name": "LICENSE-ZLIB.md",
+          "sha256": "eac3911cc3d41ffb7de705edeec755d3f83189b61839389cc9079acb54d8c5af"
+        }
+      ]
+    },
+    {
+      "name": "mio",
+      "version": "1.2.4",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c804065b0956d00a65ce119456ec48ee456f5446b904b07ee85225ba5a88ce41"
+        }
+      ]
+    },
+    {
+      "name": "moxcms",
+      "version": "0.8.1",
+      "license": "BSD-3-Clause OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE.md",
+          "sha256": "836a9c1227c6446925bee567ecfbcd4620780b4cc020c2c6019ba4b8d1295520"
+        },
+        {
+          "name": "LICENSE.md",
+          "sha256": "2aa92cada6431e75615e3fe6cb1a9082c98f777d48ae1c087c0da0e37f7b8bff"
+        }
+      ]
+    },
+    {
+      "name": "muda",
+      "version": "0.20.0",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "859a90323b684e4618786eb5affa0454d3a14872d433f0bb7e70e8e6f05d8ad4"
+        },
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "b99f9d43803f2ac979c50949df630bd8eeaf2fcd1b9fdb9093710d70f5dfb63d"
+        }
+      ]
+    },
+    {
+      "name": "new_debug_unreachable",
+      "version": "1.0.6",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "42d8a095dbffdf17dba2e5ab859b56bf19909eace29d1ece1357e2044a7ab8f6"
+        }
+      ]
+    },
+    {
+      "name": "nu-ansi-term",
+      "version": "0.50.3",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "de17beaf252685b18f8727f8e5b2826f4faadf46cf968c5b0ef89ab0b2a32ff5"
+        }
+      ]
+    },
+    {
+      "name": "num-conv",
+      "version": "0.2.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-Apache",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4d83b119f786daf6af23876c0861ffb53f624b6086424c511e608b2025370a2d"
+        }
+      ]
+    },
+    {
+      "name": "num-traits",
+      "version": "0.2.19",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "14435fbcd271e2783f721b57b7bf4f6502c1379249a4300e0e5bb774686c2d90"
+        }
+      ]
+    },
+    {
+      "name": "once_cell",
+      "version": "1.21.4",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "option-ext",
+      "version": "0.2.0",
+      "license": "MPL-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.txt",
+          "sha256": "fb72181dd02473b6e42749e14362ede6ba6202540dcc2ce98299ed9051fbde61"
+        }
+      ]
+    },
+    {
+      "name": "os_info",
+      "version": "3.15.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "7e22e7cd28d87c17031597a16b49970a28d7cbef48df84e32e83fcb17c82a5ac"
+        }
+      ]
+    },
+    {
+      "name": "parking_lot_core",
+      "version": "0.9.12",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "8d1f81ea4e87111d557b185d58d996e7bcb974c19c364197fffd4e814fd9b6fa"
+        }
+      ]
+    },
+    {
+      "name": "parking_lot",
+      "version": "0.12.5",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "8d1f81ea4e87111d557b185d58d996e7bcb974c19c364197fffd4e814fd9b6fa"
+        }
+      ]
+    },
+    {
+      "name": "percent-encoding",
+      "version": "2.3.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7a8093fb4a93f23e2bc9081b53b6187ea14a1c9303e513184726d8cdcbfa418a"
+        }
+      ]
+    },
+    {
+      "name": "phf_codegen",
+      "version": "0.13.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "ec5d7c32366268f1c8c110c2db8dc745dadc8f35a99a44c6ec3c7ed31b61413a"
+        }
+      ]
+    },
+    {
+      "name": "phf_generator",
+      "version": "0.13.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "ec5d7c32366268f1c8c110c2db8dc745dadc8f35a99a44c6ec3c7ed31b61413a"
+        }
+      ]
+    },
+    {
+      "name": "phf_macros",
+      "version": "0.13.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "ec5d7c32366268f1c8c110c2db8dc745dadc8f35a99a44c6ec3c7ed31b61413a"
+        }
+      ]
+    },
+    {
+      "name": "phf_shared",
+      "version": "0.13.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "ec5d7c32366268f1c8c110c2db8dc745dadc8f35a99a44c6ec3c7ed31b61413a"
+        }
+      ]
+    },
+    {
+      "name": "phf",
+      "version": "0.13.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "ec5d7c32366268f1c8c110c2db8dc745dadc8f35a99a44c6ec3c7ed31b61413a"
+        }
+      ]
+    },
+    {
+      "name": "pin-project-lite",
+      "version": "0.2.17",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "pkg-config",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "84e1bbfebd74e4196cfa0ea5cf58e677aa24b47c6661adbb19fb07920d089d1d"
+        }
+      ]
+    },
+    {
+      "name": "plist",
+      "version": "1.10.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENCE",
+          "sha256": "5b0ae40d1a35f7ae6591a28e44771240e6a88cb03a66c9189a45b9681639b466"
+        }
+      ]
+    },
+    {
+      "name": "png",
+      "version": "0.17.16",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "80cdd90699e446abbe50d005e6c4de2a827a5f6dce34deacce04900c7a825ecf"
+        }
+      ]
+    },
+    {
+      "name": "png",
+      "version": "0.18.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "80cdd90699e446abbe50d005e6c4de2a827a5f6dce34deacce04900c7a825ecf"
+        }
+      ]
+    },
+    {
+      "name": "potential_utf",
+      "version": "0.1.6",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "powerfmt",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-Apache",
+          "sha256": "4b05c4b43039d82b9ef8f3fb6cbf97f8312485eb9e6546a8171b37b73e048b08"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "6e972f314e81b300c51ebacaddfea1799bbf661b6c65decc4db677ce49483c9e"
+        }
+      ]
+    },
+    {
+      "name": "ppv-lite86",
+      "version": "0.2.21",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "f0a559a114200228b3a06d7d22961a7e0fc21a9c2b139a970be5830cebac8e10"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "b2a541f10560a218c2a8b9506c3b5c7ac40d2c99e2d2845eae3c4cf16c70000f"
+        }
+      ]
+    },
+    {
+      "name": "precomputed-hash",
+      "version": "0.1.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "695de7436b470fd94bf51ecb275c1352ec9be3560873e65b03fd736b286536cb"
+        }
+      ]
+    },
+    {
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "pxfm",
+      "version": "0.1.30",
+      "license": "BSD-3-Clause OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE.md",
+          "sha256": "836a9c1227c6446925bee567ecfbcd4620780b4cc020c2c6019ba4b8d1295520"
+        },
+        {
+          "name": "LICENSE.md",
+          "sha256": "2aa92cada6431e75615e3fe6cb1a9082c98f777d48ae1c087c0da0e37f7b8bff"
+        }
+      ]
+    },
+    {
+      "name": "quick-xml",
+      "version": "0.42.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-MIT.md",
+          "sha256": "12bfa73c9eacbe1e22c772b2cba1f5e3195ae9fafc7773f50493a3e6e306da01"
+        }
+      ]
+    },
+    {
+      "name": "quote",
+      "version": "1.0.47",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "rand_chacha",
+      "version": "0.9.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "fee4d7ce394c9161daabd2797e22d8d5ed80ea3c0f4524b242ab22582d2cc412"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "cc367a7134c2b07d995a2f8dea591094a1d100e49c68513f729fdf3eaf580a21"
+        }
+      ]
+    },
+    {
+      "name": "rand_core",
+      "version": "0.10.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "179c83ef07a51414e7fb13941958470bbd43c072efbe9635951ebcd7583ae5d5"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "704f0e5f1c8486094f9b08e23ff0955c895dcee8d7de7390beafcad46b5dc4d5"
+        }
+      ]
+    },
+    {
+      "name": "rand_core",
+      "version": "0.9.5",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "179c83ef07a51414e7fb13941958470bbd43c072efbe9635951ebcd7583ae5d5"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "cc367a7134c2b07d995a2f8dea591094a1d100e49c68513f729fdf3eaf580a21"
+        }
+      ]
+    },
+    {
+      "name": "rand",
+      "version": "0.9.5",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "fee4d7ce394c9161daabd2797e22d8d5ed80ea3c0f4524b242ab22582d2cc412"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "cc367a7134c2b07d995a2f8dea591094a1d100e49c68513f729fdf3eaf580a21"
+        }
+      ]
+    },
+    {
+      "name": "raw-window-handle",
+      "version": "0.6.2",
+      "license": "MIT OR Apache-2.0 OR Zlib",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE.md",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT.md",
+          "sha256": "aa69fda6dd940f9fd2a7dcd6154bfc6f8e17f582794baf366e81004b01cc7f85"
+        },
+        {
+          "name": "LICENSE-ZLIB.md",
+          "sha256": "81976b4834c3cbdd402a84b6592c03d5c3cecfc9f904c1d8baeae55ccbadf684"
+        }
+      ]
+    },
+    {
+      "name": "ref-cast-impl",
+      "version": "1.0.27",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "ref-cast",
+      "version": "1.0.27",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "regex-automata",
+      "version": "0.4.18",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "14435fbcd271e2783f721b57b7bf4f6502c1379249a4300e0e5bb774686c2d90"
+        }
+      ]
+    },
+    {
+      "name": "regex-syntax",
+      "version": "0.8.11",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "14435fbcd271e2783f721b57b7bf4f6502c1379249a4300e0e5bb774686c2d90"
+        }
+      ]
+    },
+    {
+      "name": "regex",
+      "version": "1.13.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "14435fbcd271e2783f721b57b7bf4f6502c1379249a4300e0e5bb774686c2d90"
+        }
+      ]
+    },
+    {
+      "name": "rfd",
+      "version": "0.16.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "1a6dd9555214dc748e8b80dbfa3432092e210b3068f79c6ce763c390685e4cba"
+        }
+      ]
+    },
+    {
+      "name": "rusqlite",
+      "version": "0.38.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "6061b8ea5b16d94a796c9837aadc73a8e72a11b3045c98d3a0712d2a0fef84ac"
+        }
+      ]
+    },
+    {
+      "name": "rustc_version",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "8d1f81ea4e87111d557b185d58d996e7bcb974c19c364197fffd4e814fd9b6fa"
+        }
+      ]
+    },
+    {
+      "name": "rustc-hash",
+      "version": "2.1.3",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "same-file",
+      "version": "1.0.6",
+      "license": "Unlicense/MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "739620ea44ad8f99e96ea272e583b63a7d44a83a71250d7550b2544ea6b49fbf"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "schemars_derive",
+      "version": "0.8.22",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "1ddb39b2b497012f9d13586caf7248ee26db26835258fd40291c491ce698c7ea"
+        }
+      ]
+    },
+    {
+      "name": "schemars",
+      "version": "0.8.22",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "1ddb39b2b497012f9d13586caf7248ee26db26835258fd40291c491ce698c7ea"
+        }
+      ]
+    },
+    {
+      "name": "schemars",
+      "version": "0.9.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "1ddb39b2b497012f9d13586caf7248ee26db26835258fd40291c491ce698c7ea"
+        }
+      ]
+    },
+    {
+      "name": "schemars",
+      "version": "1.2.3",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "1ddb39b2b497012f9d13586caf7248ee26db26835258fd40291c491ce698c7ea"
+        }
+      ]
+    },
+    {
+      "name": "scopeguard",
+      "version": "1.2.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "1a6aa2616e74056910aa02ac3a764d45c1b5309eac53768153ad2119637c95cb"
+        }
+      ]
+    },
+    {
+      "name": "selectors",
+      "version": "0.38.0",
+      "license": "MPL-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "licenses/third-party/selectors-0.38.0-LICENSE-MPL-2.0.txt (source: https://mozilla.org/MPL/2.0/)",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "version": "1.0.28",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "serde_derive_internals",
+      "version": "0.29.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "serde_json",
+      "version": "1.0.154",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "serde_repr",
+      "version": "0.1.21",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "serde_spanned",
+      "version": "1.1.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "9b689eac99cd74074238eacc6355aa7f26971ad99fcef4a2fa0fdb1c80407a3a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4498464c2864825d7bb4c83e2ac4e9dbb533d49964fbf218c24f8d44ee4e87a9"
+        }
+      ]
+    },
+    {
+      "name": "serde_with_macros",
+      "version": "3.24.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "fdd1c2117bcf8157d1d013d0953c0a7e6e5fab73df9e36773cd77634428568eb"
+        }
+      ]
+    },
+    {
+      "name": "serde_with",
+      "version": "3.24.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "fdd1c2117bcf8157d1d013d0953c0a7e6e5fab73df9e36773cd77634428568eb"
+        }
+      ]
+    },
+    {
+      "name": "serde-untagged",
+      "version": "0.1.9",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "serde",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "serialize-to-javascript-impl",
+      "version": "0.1.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "777eb7417541b414f0106f8bd62ba120fc9385ccf629f0aef5ce6ab617115d6f"
+        }
+      ]
+    },
+    {
+      "name": "serialize-to-javascript",
+      "version": "0.1.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "777eb7417541b414f0106f8bd62ba120fc9385ccf629f0aef5ce6ab617115d6f"
+        }
+      ]
+    },
+    {
+      "name": "servo_arc",
+      "version": "0.4.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "sha2",
+      "version": "0.10.9",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "e8541ea93f027a6c2cf077362f74492bdf0bb8354f63029962d84f1c130937a4"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4031faf6212ee74481b2597dc84fb61568d6a732480c3efdf317f2ac83d330b4"
+        }
+      ]
+    },
+    {
+      "name": "sharded-slab",
+      "version": "0.1.7",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "23c3dce12b908f6f44f977b861bc8c40937d157c45dca8e29116ee228dd33d77"
+        }
+      ]
+    },
+    {
+      "name": "shlex",
+      "version": "2.0.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "a759ce38c686a2042f62a0a6b8ea01781e3447726dcb68f4bb8b9f199feff12e"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "cc5ba5589dfb7bbc1545df0cd433427aac08b1cdf3484161d6785996317b8c3c"
+        }
+      ]
+    },
+    {
+      "name": "simd-adler32",
+      "version": "0.3.10",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.md",
+          "sha256": "627eff66d6c4b984355e737e8a92b262d584865956e93a1ece6e285a083d8be9"
+        }
+      ]
+    },
+    {
+      "name": "siphasher",
+      "version": "1.0.4",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "24e26e8fb783e2db1c502733a49f69865ea6cb6245bc13ae8429796a0f5e0a48"
+        },
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "21a2121221d2a35df2d8d333d00a61ed240446b6107092741ff996941acdc919"
+        }
+      ]
+    },
+    {
+      "name": "smallvec",
+      "version": "1.16.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7f194ae45c2525a57443f7edabd392e8218109ee81a4bce70d385104c87c1a71"
+        }
+      ]
+    },
+    {
+      "name": "socket2",
+      "version": "0.6.5",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "84e1bbfebd74e4196cfa0ea5cf58e677aa24b47c6661adbb19fb07920d089d1d"
+        }
+      ]
+    },
+    {
+      "name": "softbuffer",
+      "version": "0.4.8",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "1fc3bc7f4a1b9e2f87c3d2bca91c78bf33607a79603de9b19569721ad26d12d2"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "f8babf2965a40be248ec6d5cefa3eb225ae37c971e85a2c17d8babe20e65d562"
+        }
+      ]
+    },
+    {
+      "name": "stable_deref_trait",
+      "version": "1.2.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "5e05b024f653a5ce199e77cbbbd42fb5553562ec714b819421ed0c3e552a75d7"
+        }
+      ]
+    },
+    {
+      "name": "string_cache_codegen",
+      "version": "0.6.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "3bfacc197ff245b6217891d481f11cf9be791a06baa086ba1f80c80a2273e947"
+        }
+      ]
+    },
+    {
+      "name": "string_cache",
+      "version": "0.9.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "3bfacc197ff245b6217891d481f11cf9be791a06baa086ba1f80c80a2273e947"
+        }
+      ]
+    },
+    {
+      "name": "strsim",
+      "version": "0.11.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "8fd8980cab8977a58aecdb4c48857aa6b70a64250cc923b3eeb0ecd903c51def"
+        }
+      ]
+    },
+    {
+      "name": "symlink",
+      "version": "0.1.0",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "52404bf8d9d7e9fdf723c02a79bc515a1491d6da082b795897df887f9fdc04c4"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "version": "2.0.119",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "version": "3.0.9",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "synstructure",
+      "version": "0.14.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "3a036676ec8c0dba1c24b96f83595456280b7a754ddee64585dd8048ed2b087f"
+        }
+      ]
+    },
+    {
+      "name": "sys-locale",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "29243dcc52a7e76cca2daf8afa4ec94faa73261aa155a67b53a90d3a6a270a18"
+        }
+      ]
+    },
+    {
+      "name": "tao",
+      "version": "0.37.1",
+      "license": "Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+        },
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "28694f36acab4f505232fc18954400c323a43402098abd2ce0f8510d510ed04d"
+        }
+      ]
+    },
+    {
+      "name": "tauri-build",
+      "version": "2.7.2",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-codegen",
+      "version": "2.7.2",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-macros",
+      "version": "2.7.2",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-plugin-autostart",
+      "version": "2.7.0",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "eb8a6c84630461b352badcab1dbe5d0168c56d377358b2b8c86b51003272d5ef"
+        },
+        {
+          "name": "LICENSE_APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE_MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-plugin-dialog",
+      "version": "2.8.3",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "eb8a6c84630461b352badcab1dbe5d0168c56d377358b2b8c86b51003272d5ef"
+        },
+        {
+          "name": "LICENSE_APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE_MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-plugin-fs",
+      "version": "2.7.1",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "eb8a6c84630461b352badcab1dbe5d0168c56d377358b2b8c86b51003272d5ef"
+        },
+        {
+          "name": "LICENSE_APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE_MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-plugin-single-instance",
+      "version": "2.5.3",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "eb8a6c84630461b352badcab1dbe5d0168c56d377358b2b8c86b51003272d5ef"
+        },
+        {
+          "name": "LICENSE_APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE_MIT",
+          "sha256": "b7f455413bfe5f9d7da501a4468d4c5f866a432c325947e98cc9535e8b26cd6d"
+        }
+      ]
+    },
+    {
+      "name": "tauri-plugin",
+      "version": "2.7.1",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "licenses/third-party/tauri-plugin-2.7.1-LICENSE-MIT.txt (source: https://github.com/tauri-apps/tauri/blob/30da1fd6e17de6107ecc850c95dfb16b5729f2dd/LICENSE-MIT)",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        },
+        {
+          "name": "licenses/third-party/tauri-plugin-2.7.1-LICENSE-APACHE-2.0.txt (source: https://github.com/tauri-apps/tauri/blob/30da1fd6e17de6107ecc850c95dfb16b5729f2dd/LICENSE-APACHE-2.0)",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        }
+      ]
+    },
+    {
+      "name": "tauri-runtime-wry",
+      "version": "2.12.1",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-runtime",
+      "version": "2.12.1",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-utils",
+      "version": "2.10.1",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tauri-winres",
+      "version": "0.3.6",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "a2c382fbddcc15f830951f668ccf30a97eb340f89d2bae6a5ef283ef61c2ac7b"
+        }
+      ]
+    },
+    {
+      "name": "tauri",
+      "version": "2.12.3",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE-2.0",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607"
+        }
+      ]
+    },
+    {
+      "name": "tempfile",
+      "version": "3.27.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7bdd5c5e8ad0c973e00ae0cc281ad93c5991cae17dcee281198a625475beb3dc"
+        }
+      ]
+    },
+    {
+      "name": "tendril",
+      "version": "0.5.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "dfa7fbad0178fda1a1294a35f2d7b04b054341a7811b00b0ff638d5a1f01c07f"
+        }
+      ]
+    },
+    {
+      "name": "thiserror-impl",
+      "version": "2.0.21",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "thiserror",
+      "version": "2.0.21",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "thread_local",
+      "version": "1.1.10",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "8d1f81ea4e87111d557b185d58d996e7bcb974c19c364197fffd4e814fd9b6fa"
+        }
+      ]
+    },
+    {
+      "name": "time-core",
+      "version": "0.1.9",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-Apache",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7fdbca77dec6709aaa7ce778f43f3e8c5c860302c029f989dddc141bb036c87a"
+        }
+      ]
+    },
+    {
+      "name": "time-macros",
+      "version": "0.2.32",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-Apache",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7fdbca77dec6709aaa7ce778f43f3e8c5c860302c029f989dddc141bb036c87a"
+        }
+      ]
+    },
+    {
+      "name": "time",
+      "version": "0.3.55",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-Apache",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7fdbca77dec6709aaa7ce778f43f3e8c5c860302c029f989dddc141bb036c87a"
+        }
+      ]
+    },
+    {
+      "name": "tinystr",
+      "version": "0.8.4",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "tinyvec",
+      "version": "1.13.3",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE.md",
+          "sha256": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b"
+        },
+        {
+          "name": "LICENSE-MIT.md",
+          "sha256": "bccaa8b6c09f94e81f06696e179dbe058464bbdfbc823b6d49cada1d71e84ac3"
+        },
+        {
+          "name": "LICENSE-ZLIB.md",
+          "sha256": "943f36fd309fb5ea67a82f577433f4ed3bc877e5b00f9b874e2f8b7f72bf0bdc"
+        }
+      ]
+    },
+    {
+      "name": "tokio",
+      "version": "1.53.3",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "3e1bef82aa0dfee4504ad211f7e4895153e3191db6ab179f94a7e20f990a0b67"
+        }
+      ]
+    },
+    {
+      "name": "toml_datetime",
+      "version": "1.1.2+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "9b689eac99cd74074238eacc6355aa7f26971ad99fcef4a2fa0fdb1c80407a3a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4498464c2864825d7bb4c83e2ac4e9dbb533d49964fbf218c24f8d44ee4e87a9"
+        }
+      ]
+    },
+    {
+      "name": "toml_parser",
+      "version": "1.1.5+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "9b689eac99cd74074238eacc6355aa7f26971ad99fcef4a2fa0fdb1c80407a3a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4498464c2864825d7bb4c83e2ac4e9dbb533d49964fbf218c24f8d44ee4e87a9"
+        }
+      ]
+    },
+    {
+      "name": "toml_writer",
+      "version": "1.1.3+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "9b689eac99cd74074238eacc6355aa7f26971ad99fcef4a2fa0fdb1c80407a3a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4498464c2864825d7bb4c83e2ac4e9dbb533d49964fbf218c24f8d44ee4e87a9"
+        }
+      ]
+    },
+    {
+      "name": "toml",
+      "version": "1.1.8+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "9b689eac99cd74074238eacc6355aa7f26971ad99fcef4a2fa0fdb1c80407a3a"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "4498464c2864825d7bb4c83e2ac4e9dbb533d49964fbf218c24f8d44ee4e87a9"
+        }
+      ]
+    },
+    {
+      "name": "tracing-appender",
+      "version": "0.2.5",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c1e08ee9a7288bf649d6a78f6079006333df4212f5fcda85be1a0a451f71852d"
+        }
+      ]
+    },
+    {
+      "name": "tracing-attributes",
+      "version": "0.1.31",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c1e08ee9a7288bf649d6a78f6079006333df4212f5fcda85be1a0a451f71852d"
+        }
+      ]
+    },
+    {
+      "name": "tracing-core",
+      "version": "0.1.36",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c1e08ee9a7288bf649d6a78f6079006333df4212f5fcda85be1a0a451f71852d"
+        }
+      ]
+    },
+    {
+      "name": "tracing-log",
+      "version": "0.2.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c1e08ee9a7288bf649d6a78f6079006333df4212f5fcda85be1a0a451f71852d"
+        }
+      ]
+    },
+    {
+      "name": "tracing-subscriber",
+      "version": "0.3.23",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c1e08ee9a7288bf649d6a78f6079006333df4212f5fcda85be1a0a451f71852d"
+        }
+      ]
+    },
+    {
+      "name": "tracing",
+      "version": "0.1.44",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "c1e08ee9a7288bf649d6a78f6079006333df4212f5fcda85be1a0a451f71852d"
+        }
+      ]
+    },
+    {
+      "name": "trash",
+      "version": "5.2.9",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE.txt",
+          "sha256": "2e5096718c28d1de62af32d75b157de85e2b05dfeefb4fd0598cd842c1c5f96b"
+        }
+      ]
+    },
+    {
+      "name": "tray-icon",
+      "version": "0.25.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "859a90323b684e4618786eb5affa0454d3a14872d433f0bb7e70e8e6f05d8ad4"
+        },
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "6c1e5d0ccf5e8951401cb964036ae664d52fc8d1148173b53bc54fc534f5d404"
+        }
+      ]
+    },
+    {
+      "name": "typeid",
+      "version": "1.0.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    },
+    {
+      "name": "typenum",
+      "version": "1.20.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "db11fec9946737df39ca3898d9cd8c10ec6f6c3a884a6802b0ad0b81b4e8f23a"
+        },
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "65dc2a869ff7fe71d6c062f9f0977b0274e109e0a407fa4eea2570063902c2e7"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "87ebb37988efc3285a41635c6a9fd38147e1e581b5f0556a284d5ab8fa5cdd4c"
+        }
+      ]
+    },
+    {
+      "name": "ulid",
+      "version": "1.2.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "32e32fba7bcd1981deb6ded91b97dd9a38f522b9c8614a9402cff6a433c20445"
+        }
+      ]
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.27",
+      "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "85ad950cce8752f716dbf49be95b2639172cb49f291336d57f1fdc9989e38179"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        },
+        {
+          "name": "LICENSE-UNICODE",
+          "sha256": "361d7912957842f2ce61c774b14afba41ae91df84882982e6f7e749e01c07c91"
+        }
+      ]
+    },
+    {
+      "name": "unicode-segmentation",
+      "version": "1.13.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "033a9383ff21d1e4811d98dd2e0081b0ba0d9c9a31d6c7ba9e63e3488479bf29"
+        }
+      ]
+    },
+    {
+      "name": "url",
+      "version": "2.5.8",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7a8093fb4a93f23e2bc9081b53b6187ea14a1c9303e513184726d8cdcbfa418a"
+        }
+      ]
+    },
+    {
+      "name": "urlpattern",
+      "version": "0.6.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "f2459c4b106b4bee2204dde164c673160c9292d4177a5f92e0b116213c72a3b7"
+        }
+      ]
+    },
+    {
+      "name": "utf8_iter",
+      "version": "1.0.4",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "7dc2f64024477c92b147ae4a93bbcef90031b33ba0de6a84bd570d59e6c0688b"
+        }
+      ]
+    },
+    {
+      "name": "uuid",
+      "version": "1.28.0",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "11cd7e6caed4b2377bdc3a08deb5a565efb76f0d747cfb2e26c7f7c1f6302e54"
+        }
+      ]
+    },
+    {
+      "name": "vcpkg",
+      "version": "0.2.15",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "21bdad3634c30525d939bfef044223362cdd12b93db06c0e4783f16e1d9e2da8"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "2e57af7e91fc1fd7fabc803f45c3cd88504e2a5eb697ca221b558f2e10d92d21"
+        }
+      ]
+    },
+    {
+      "name": "version_check",
+      "version": "0.9.5",
+      "license": "MIT/Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "ed2fda479dacddadebb37fe6594515ed84a03e892721189c06cf3f86fa8e3af0"
+        }
+      ]
+    },
+    {
+      "name": "vswhom-sys",
+      "version": "0.1.3",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "b9720ca7a91fb6bf9dba0b1ef3f36e2c520c864a3a2f12cb9e310439139df6b3"
+        }
+      ]
+    },
+    {
+      "name": "vswhom",
+      "version": "0.1.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "b9720ca7a91fb6bf9dba0b1ef3f36e2c520c864a3a2f12cb9e310439139df6b3"
+        }
+      ]
+    },
+    {
+      "name": "walkdir",
+      "version": "2.5.0",
+      "license": "Unlicense/MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "154c1af2b38e25e5c18613dfe352eed29b0863cb39e494007822cdeb39150ac5"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "web_atoms",
+      "version": "0.2.6",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "35af0fd883383c93182e1905fcfab6ee99d70fdc34254ab8da24b9c8ac2e69f1"
+        }
+      ]
+    },
+    {
+      "name": "web-time",
+      "version": "1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "b7bb0c98ad20c5e4749a3d9c5c2ed94af7f3792b91ac5939bddb007f9c02df08"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "32ae0b6c9e4c00e6df1a408331fce92676e82f5bc1b7fd43f0273a60a0eb646e"
+        }
+      ]
+    },
+    {
+      "name": "webview2-com-macros",
+      "version": "0.8.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "licenses/third-party/webview2-com-macros-0.8.1-LICENSE.txt (source: https://github.com/wravery/webview2-rs/blob/dffa41a8a46d3f5565eefbff2de57d38d399f158/LICENSE)",
+          "sha256": "008f1b11c6d18763126e46b92fe95de75dc318df884a0aaa795a54ea53ad7aa7"
+        }
+      ]
+    },
+    {
+      "name": "webview2-com-sys",
+      "version": "0.39.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "licenses/third-party/webview2-com-0.39.1-LICENSE.txt (source: https://github.com/wravery/webview2-rs/blob/edc2caf886175ccaebe86078c9cfe1ae2a187328/LICENSE)",
+          "sha256": "008f1b11c6d18763126e46b92fe95de75dc318df884a0aaa795a54ea53ad7aa7"
+        }
+      ]
+    },
+    {
+      "name": "webview2-com",
+      "version": "0.39.1",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "licenses/third-party/webview2-com-0.39.1-LICENSE.txt (source: https://github.com/wravery/webview2-rs/blob/edc2caf886175ccaebe86078c9cfe1ae2a187328/LICENSE)",
+          "sha256": "008f1b11c6d18763126e46b92fe95de75dc318df884a0aaa795a54ea53ad7aa7"
+        }
+      ]
+    },
+    {
+      "name": "widestring",
+      "version": "1.2.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "4bf96504d6e83ce5c6fc7167f1795d9ceaa68e70ab86bc5d08ab93184262bbbe"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "1847e0e0698142ed4347c1441a9fa81c8fbddd44b1d8bbcd5e3647f991759d7f"
+        }
+      ]
+    },
+    {
+      "name": "winapi-util",
+      "version": "0.1.11",
+      "license": "Unlicense OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "COPYING",
+          "sha256": "65314a6c96683f76f7495709bb0ddecb4eaa6fa244b28f23c4812ef8e5524066"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "739620ea44ad8f99e96ea272e583b63a7d44a83a71250d7550b2544ea6b49fbf"
+        },
+        {
+          "name": "UNLICENSE",
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        }
+      ]
+    },
+    {
+      "name": "window-vibrancy",
+      "version": "0.8.1",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "b46700117441967dccaa4f348e7d774953a3863861efe1fe86f5af8ad73fa1be"
+        },
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "bb8278137f730fd0445c79e2144df32b6a4a8226ec01194a50a7ded93a070a2d"
+        }
+      ]
+    },
+    {
+      "name": "windows_x86_64_msvc",
+      "version": "0.53.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-collections",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-core",
+      "version": "0.62.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-future",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-implement",
+      "version": "0.60.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-interface",
+      "version": "0.59.3",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-link",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-numerics",
+      "version": "0.3.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-registry",
+      "version": "0.6.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-result",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-strings",
+      "version": "0.5.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-sys",
+      "version": "0.60.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-sys",
+      "version": "0.61.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-targets",
+      "version": "0.53.5",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-threading",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows-version",
+      "version": "0.1.7",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "windows",
+      "version": "0.62.2",
+      "license": "MIT OR Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "license-apache-2.0",
+          "sha256": "783829b43aacb86cb8e6cedcd777210c13f2081aae94419cc7a30e112977d488"
+        },
+        {
+          "name": "license-mit",
+          "sha256": "ff82c90f84945c60601e96b43246009b9bc589f3ebe1cd8a0fd39a3520d8c310"
+        }
+      ]
+    },
+    {
+      "name": "winnow",
+      "version": "1.0.4",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "8793aa4141de4b16b6fdd5f7eb3d30e78ccd6fcb13292202f11a9050c0da7f5d"
+        }
+      ]
+    },
+    {
+      "name": "winreg",
+      "version": "0.56.0",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "d9ba37d9bbdf711b0de66cd3b200142b10b7038e573fb869d535a27ce41165ec"
+        }
+      ]
+    },
+    {
+      "name": "writeable",
+      "version": "0.6.4",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "wry",
+      "version": "0.57.0",
+      "license": "Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "86eb6a41ef640b92ac12ed824f287f4c41101d31ac58c85d4d37ffeaa1a8b239"
+        },
+        {
+          "name": "LICENSE.spdx",
+          "sha256": "26235c41e314fb0da35b33b2bb5bcbc4dd523839f8eeca52efcd43586f441fb5"
+        }
+      ]
+    },
+    {
+      "name": "xcap",
+      "version": "0.9.8",
+      "license": "Apache-2.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "135d929a297bfa12c86f6d1ede3d4eeab8cd68139db24adebada1a9c42d20381"
+        }
+      ]
+    },
+    {
+      "name": "yoke-derive",
+      "version": "0.8.4",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "yoke",
+      "version": "0.8.3",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "zerocopy",
+      "version": "0.8.63",
+      "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "sha256": "98ed0ad9db8a72957b9c45941fe2ed31933a3beacbd193e662df483d0643a13d"
+        },
+        {
+          "name": "LICENSE-BSD",
+          "sha256": "47248d1ec833e0771ddacb65f2cf9978785f4a9976b5b0b69d1e33c60a50be55"
+        },
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "a03d4daa4f46496a592dbf6734f5ee16ed52f1eb7a56ae4648d609ebf0efd0b7"
+        }
+      ]
+    },
+    {
+      "name": "zerofrom-derive",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "zerofrom",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "zerotrie",
+      "version": "0.2.5",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "zerovec-derive",
+      "version": "0.11.6",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "zerovec",
+      "version": "0.11.8",
+      "license": "Unicode-3.0",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "cde87abe221f413fede55ded0f17985f37b8fdc23e5f6cba9a3955437facb3ae"
+        }
+      ]
+    },
+    {
+      "name": "zlib-rs",
+      "version": "0.6.8",
+      "license": "Zlib",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE",
+          "sha256": "1a7d409d51427f4f3edeb7c0a015fc0ef0369ce4a12b9d2ae01772ab35ad1536"
+        }
+      ]
+    },
+    {
+      "name": "zmij",
+      "version": "1.0.23",
+      "license": "MIT",
+      "kind": "rust-runtime-and-build",
+      "files": [
+        {
+          "name": "LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ]
+    }
+  ]
+}

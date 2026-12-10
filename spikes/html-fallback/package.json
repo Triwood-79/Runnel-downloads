@@ -1,0 +1,12 @@
+{
+  "name": "reservoir-html-fallback-probe",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test probe.test.cjs"
+  },
+  "dependencies": {
+    "turndown": "7.2.4",
+    "turndown-plugin-gfm": "1.0.2"
+  }
+}

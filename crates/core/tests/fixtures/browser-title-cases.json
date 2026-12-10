@@ -1,0 +1,352 @@
+[
+  {
+    "app": "chrome.exe",
+    "title": "Article 中文 café 和另外 8 个页面 - Google Chrome",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 中文 café和另外２１个页面 - Google Chrome",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 中文 café 和其他 1 个标签页 - Google Chrome",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 中文 café 及其他 3 個頁面 - Google Chrome",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 中文 café 與另外 2 個分頁 - Google Chrome",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 中文 café and 1 more page - Google Chrome",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 中文 café and 8 more tabs - Google Chrome",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 中文 café AND 3 MORE PAGES - Google Chrome",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article 中文 café 和另外 8 个页面 - Microsoft Edge",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article 中文 café和另外２１个页面 - Microsoft Edge",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article 中文 café 和其他 1 个标签页 - Microsoft Edge",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article 中文 café 及其他 3 個頁面 - Microsoft Edge",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article 中文 café 與另外 2 個分頁 - Microsoft Edge",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article 中文 café and 1 more page - Microsoft Edge",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article 中文 café and 8 more tabs - Microsoft Edge",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article 中文 café AND 3 MORE PAGES - Microsoft Edge",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "firefox.exe",
+    "title": "Article 中文 café 和另外 8 个页面 - Mozilla Firefox",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "firefox.exe",
+    "title": "Article 中文 café和另外２１个页面 - Mozilla Firefox",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "firefox.exe",
+    "title": "Article 中文 café 和其他 1 个标签页 - Mozilla Firefox",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "firefox.exe",
+    "title": "Article 中文 café 及其他 3 個頁面 - Mozilla Firefox",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "firefox.exe",
+    "title": "Article 中文 café 與另外 2 個分頁 - Mozilla Firefox",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "firefox.exe",
+    "title": "Article 中文 café and 1 more page - Mozilla Firefox",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "firefox.exe",
+    "title": "Article 中文 café and 8 more tabs - Mozilla Firefox",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "firefox.exe",
+    "title": "Article 中文 café AND 3 MORE PAGES - Mozilla Firefox",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "brave.exe",
+    "title": "Article 中文 café 和另外 8 个页面 - Brave",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "brave.exe",
+    "title": "Article 中文 café和另外２１个页面 - Brave",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "brave.exe",
+    "title": "Article 中文 café 和其他 1 个标签页 - Brave",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "brave.exe",
+    "title": "Article 中文 café 及其他 3 個頁面 - Brave",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "brave.exe",
+    "title": "Article 中文 café 與另外 2 個分頁 - Brave",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "brave.exe",
+    "title": "Article 中文 café and 1 more page - Brave",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "brave.exe",
+    "title": "Article 中文 café and 8 more tabs - Brave",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "brave.exe",
+    "title": "Article 中文 café AND 3 MORE PAGES - Brave",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "vivaldi.exe",
+    "title": "Article 中文 café 和另外 8 个页面 - Vivaldi",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "vivaldi.exe",
+    "title": "Article 中文 café和另外２１个页面 - Vivaldi",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "vivaldi.exe",
+    "title": "Article 中文 café 和其他 1 个标签页 - Vivaldi",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "vivaldi.exe",
+    "title": "Article 中文 café 及其他 3 個頁面 - Vivaldi",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "vivaldi.exe",
+    "title": "Article 中文 café 與另外 2 個分頁 - Vivaldi",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "vivaldi.exe",
+    "title": "Article 中文 café and 1 more page - Vivaldi",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "vivaldi.exe",
+    "title": "Article 中文 café and 8 more tabs - Vivaldi",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "vivaldi.exe",
+    "title": "Article 中文 café AND 3 MORE PAGES - Vivaldi",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "opera.exe",
+    "title": "Article 中文 café 和另外 8 个页面 - Opera",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "opera.exe",
+    "title": "Article 中文 café和另外２１个页面 - Opera",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "opera.exe",
+    "title": "Article 中文 café 和其他 1 个标签页 - Opera",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "opera.exe",
+    "title": "Article 中文 café 及其他 3 個頁面 - Opera",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "opera.exe",
+    "title": "Article 中文 café 與另外 2 個分頁 - Opera",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "opera.exe",
+    "title": "Article 中文 café and 1 more page - Opera",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "opera.exe",
+    "title": "Article 中文 café and 8 more tabs - Opera",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "opera.exe",
+    "title": "Article 中文 café AND 3 MORE PAGES - Opera",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "arc.exe",
+    "title": "Article 中文 café 和另外 8 个页面 - Arc",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "arc.exe",
+    "title": "Article 中文 café和另外２１个页面 - Arc",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "arc.exe",
+    "title": "Article 中文 café 和其他 1 个标签页 - Arc",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "arc.exe",
+    "title": "Article 中文 café 及其他 3 個頁面 - Arc",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "arc.exe",
+    "title": "Article 中文 café 與另外 2 個分頁 - Arc",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "arc.exe",
+    "title": "Article 中文 café and 1 more page - Arc",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "arc.exe",
+    "title": "Article 中文 café and 8 more tabs - Arc",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "arc.exe",
+    "title": "Article 中文 café AND 3 MORE PAGES - Arc",
+    "expected": "Article 中文 café"
+  },
+  {
+    "app": "C:\\Browsers\\msedge.EXE",
+    "title": "Article 和另外 8 个页面 - Microsoft Edge - Work",
+    "expected": "Article"
+  },
+  {
+    "app": "C:/Browsers/msedge.exe",
+    "title": "Article and 9 more pages - Personal - Microsoft​ Edge",
+    "expected": "Article"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article - Microsoft Edge - 个人",
+    "expected": "Article"
+  },
+  {
+    "app": "msedge.exe",
+    "title": "Article - Work",
+    "expected": "Article - Work"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 和另外 8 个页面的说明 - Google Chrome",
+    "expected": "Article 和另外 8 个页面的说明"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article and 3 more pages explained - Google Chrome",
+    "expected": "Article and 3 more pages explained"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article 和另外几个页面 - Google Chrome",
+    "expected": "Article 和另外几个页面"
+  },
+  {
+    "app": "notes.exe",
+    "title": "Article 和另外 8 个页面 - Google Chrome",
+    "expected": "Article 和另外 8 个页面 - Google Chrome"
+  },
+  {
+    "app": "winword.exe",
+    "title": "Article and 8 more pages",
+    "expected": "Article and 8 more pages"
+  },
+  {
+    "app": "",
+    "title": "Article 和另外 8 个页面",
+    "expected": "Article 和另外 8 个页面"
+  },
+  {
+    "app": "notchrome.exe",
+    "title": "Article and 8 more pages - Google Chrome",
+    "expected": "Article and 8 more pages - Google Chrome"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article (2026) — chapter 2 - Google Chrome",
+    "expected": "Article (2026) — chapter 2"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article and   8  more  pages - Google Chrome",
+    "expected": "Article"
+  },
+  {
+    "app": "chrome.exe",
+    "title": "Article and\t１ more\tpage - Google Chrome",
+    "expected": "Article"
+  }
+]

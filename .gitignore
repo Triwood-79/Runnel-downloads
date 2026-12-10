@@ -1,0 +1,16 @@
+target/
+node_modules/
+dist/
+*.log
+.reservoir.local.json
+.env
+.env.*
+artifacts/
+capture-output/
+installers/
+spikes/toast-probe/gen/
+apps/desktop/src-tauri/gen/
+
+# Native test evidence can contain machine-specific paths.
+docs/evidence/*
+!docs/evidence/.gitkeep

@@ -1,0 +1,6 @@
+packages:
+  - apps/desktop
+allowBuilds:
+  esbuild: true
+overrides:
+  abbrev@1.0.3: 1.1.1
