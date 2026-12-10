@@ -7,7 +7,7 @@
 <p align="center"><strong>A local-first Windows app for collecting context and handing it to your AI.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Triwood-79/runnel/releases"><strong>Download for Windows</strong></a>
+  <a href="https://github.com/Triwood-79/runnel/releases/tag/v0.1.1-alpha.3"><strong>Download Windows preview</strong></a>
   · <a href="README.zh-CN.md">简体中文</a>
   · <a href="#develop-and-validate">Build from source</a>
   · <a href="https://github.com/Triwood-79/runnel/issues/new/choose">Give feedback</a>

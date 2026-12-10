@@ -7,7 +7,7 @@
 <p align="center"><strong>先把素材收在本机，需要时再交给你常用的 AI。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Triwood-79/runnel/releases"><strong>下载 Windows 预览版</strong></a>
+  <a href="https://github.com/Triwood-79/runnel/releases/tag/v0.1.1-alpha.3"><strong>下载 Windows 预览版</strong></a>
   · <a href="README.md">English</a>
   · <a href="README.md#develop-and-validate">从源码构建</a>
   · <a href="https://github.com/Triwood-79/runnel/issues/new/choose">反馈问题</a>
