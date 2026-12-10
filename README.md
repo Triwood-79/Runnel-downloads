@@ -1,8 +1,31 @@
-# Runnel
+<p align="center">
+  <img src="apps/desktop/src/assets/brand/runnel-512.png" width="80" height="80" alt="">
+</p>
 
-[中文使用指南](README.zh-CN.md)
+<h1 align="center">Runnel</h1>
 
-A Windows desktop preview for collecting materials locally and handing a selected batch to your own AI. No account, AI API key, telemetry or automatic cloud upload is required.
+<p align="center"><strong>A local-first Windows app for collecting context and handing it to your AI.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/Triwood-79/runnel/releases"><strong>Download for Windows</strong></a>
+  · <a href="README.zh-CN.md">简体中文</a>
+  · <a href="#develop-and-validate">Build from source</a>
+  · <a href="https://github.com/Triwood-79/runnel/issues/new/choose">Give feedback</a>
+</p>
+
+## Collect as you work
+
+Save text, screenshots, file references, and quick notes in one inbox. Keep the original excerpt, its source, and your own notes together as you decide what to use.
+
+![The Runnel collection with two cycling notes selected, each showing its original excerpt, a separate note, and a source link](docs/screenshots/collection-en.png)
+
+## Hand off one batch
+
+Select the materials you need, write what you want done, then use **Copy for AI** to bring the batch into your usual chat. You can also export it as a folder for a local agent.
+
+![A Runnel batch showing the task, selected materials, and the Copy for AI button](docs/screenshots/handoff-en.png)
+
+*Both screenshots use fictional sample material. Runnel keeps captures on your device and requires no account or AI API key.*
 
 ## Install and first run
 

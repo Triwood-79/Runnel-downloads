@@ -1,10 +1,31 @@
-# Runnel
+<p align="center">
+  <img src="apps/desktop/src/assets/brand/runnel-512.png" width="80" height="80" alt="">
+</p>
 
-[English and build instructions](README.md)
+<h1 align="center">Runnel</h1>
 
-Runnel 是一个 Windows 桌面工具。看到有用的文字、截图或文件时，先把它们收进同一个地方。等你准备好提问，再挑选素材、写下这次的任务，一起交给自己常用的 AI。
+<p align="center"><strong>先把素材收在本机，需要时再交给你常用的 AI。</strong></p>
 
-[下载 Windows x64 预览版](https://github.com/Triwood-79/runnel/releases) · [反馈问题](https://github.com/Triwood-79/runnel/issues/new/choose)
+<p align="center">
+  <a href="https://github.com/Triwood-79/runnel/releases"><strong>下载 Windows 预览版</strong></a>
+  · <a href="README.md">English</a>
+  · <a href="README.md#develop-and-validate">从源码构建</a>
+  · <a href="https://github.com/Triwood-79/runnel/issues/new/choose">反馈问题</a>
+</p>
+
+## 边看边收
+
+把看到的文字、截图、文件引用和随手记收进同一个收集箱。回头再看时，原文、出处和自己的备注都在。
+
+![Runnel 收集箱，勾选了两条骑行素材，每条都保留了原文、备注和出处](docs/screenshots/collection-zh-cn.png)
+
+## 选好素材，一次交给 AI
+
+勾选这次要用的素材，写一句处理要求，点「复制给 AI」后粘贴到常用的聊天工具。也可以导出一个文件夹，交给本地 Agent。
+
+![Runnel 批次界面，展示处理要求、所选素材和「复制给 AI」按钮](docs/screenshots/handoff-zh-cn.png)
+
+*截图中的骑行素材均为虚构示例。Runnel 在本机保存素材，无需注册账号或配置 AI API Key。*
 
 ## 安装
 
@@ -23,7 +44,6 @@ Runnel 将素材保存在本机。发送前由你决定交给哪个 AI。关闭�
 ## 反馈
 
 请注明版本、Windows 版本、操作步骤，以及实际发生了什么。请用合成材料复现，提交前遮住个人文件路径、聊天内容和账户信息。公开反馈需要登录 GitHub。
-
 
 ## 开源许可
 
